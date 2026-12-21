@@ -1,0 +1,103 @@
+/* Keep the site's navigation, type and warm page background. */
+.site-main:has(#nea) { padding-top: 2rem; padding-bottom:2rem }
+#nea { --ink:#122c44; --dim:#586f80; --sea:#0c737a; --line:#dbe5e9; color:var(--ink); font-variant-numeric:tabular-nums; }
+#nea button,#nea select { min-height:38px; padding:6px 13px; line-height:1.35; font-family:inherit; font-size:14px; font-weight:600; color:var(--ink); background:white; border:1px solid #cedce4; border-radius:9px; cursor:pointer; transition:background .15s }
+#nea :is(button,select):hover:not(:disabled) { background:#eaf4f6 }
+#nea button:disabled { cursor:default; opacity:.42 }
+#nea :focus-visible { outline:3px solid #e5903c;outline-offset:3px }
+#nea .sky { display:flex; align-items:center; min-height:230px; position:relative; isolation:isolate; border-radius:24px; overflow:hidden; color:white; background:radial-gradient(ellipse at 80% 60%,#204768,transparent 60%),linear-gradient(106deg,#0b1f35,#0f304a 74%,#152839); }
+#nea .orbits { position:absolute; right:0; top:0; width:60%; height:100%; z-index:-1; mask-image:linear-gradient(90deg,transparent,#000 28%) }
+#nea .sky-copy { padding:30px 4% }
+#nea .sky-kicker { color:#90d9d7; font-size:12px; letter-spacing:.19em; font-weight:700 }
+#nea h1 { font-size:clamp(27px,3.35vw,39px); line-height:1.3; letter-spacing:.015em; margin:4px 0 16px; color:white }
+#nea #headline { margin:0; color:#d4e5f2; font-size:15px }
+#nea .metrics { display:flex; gap:10px; align-items:baseline; flex-wrap:wrap; line-height:1.1; margin-top:6px }
+#nea #total { font-size:clamp(42px,5vw,56px); letter-spacing:-.035em; font-weight:650 }
+#nea #unit { font-size:16px; color:#d9e9f7 }
+#nea #interval { color:#9be1d5; margin-left:10px; font-size:14px }
+#nea #language { position:absolute; right:18px; top:18px; font-size:12px; min-height:31px; padding:4px 10px; background:#11293c8c; border-color:#ffffff4a; color:white }
+#nea #language:hover { background:#31546b }
+#nea .chart-card { margin-top:18px; padding:0 3.6% 20px; background:#ffffffef; box-shadow:0 15px 46px #2339490c; border:1px solid #12345619; border-radius:22px }
+#nea .toolbar,#nea .section-line { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px }
+#nea .toolbar { padding:19px 0; border-bottom:1px solid var(--line) }
+#nea :is(.dates,.actions,.radios) { display:flex; align-items:center; gap:7px }
+#nea .dates :is(#back,#next) { width:38px; padding:0 0 3px; font-size:24px; line-height:1 }
+#nea #latest { color:var(--sea); border:none }
+#nea .radios { background:#eaf0f3; padding:4px; border-radius:11px; gap:0 }
+#nea .radios button { border:0; background:none; color:var(--dim); min-height:33px; font-size:14px; padding:6px 17px }
+#nea .radios [aria-pressed=true],#nea .radios [aria-pressed=true]:hover { color:#fff; background:#17435d }
+#nea .section-line { margin:22px 0 20px }
+#nea h2 { font-size:20px; line-height:1.35; margin:0 }
+#nea :is(#hint,#credit,#notice,#misc,.notes p) { font-size:14px; color:var(--dim); margin:5px 0 0; line-height:1.7 }
+#nea .actions :is(button,select) { min-height:34px; padding:5px 10px; font-size:13px }
+#nea #notice { padding:10px 12px; background:#fff4d8; color:#6a4d16; border-radius:7px; margin:12px 0 0 }
+#nea .r { display:grid; grid-template-columns:30px minmax(118px,14%) 1fr 76px 68px; gap:12px; align-items:center }
+#nea .heads { font-size:12px; font-weight:600; color:var(--dim); margin-bottom:6px }
+#nea .tick-zone { display:block; position:relative; height:18px; font-weight:400 }
+#nea .tick { position:absolute; transform:translateX(-50%); white-space:nowrap; font-size:11px }
+#nea summary { cursor:pointer; list-style:none }
+#nea summary::-webkit-details-marker { display:none }
+#nea .r:not(.heads) { min-height:44px; font-size:15px; border-radius:8px }
+#nea .r:not(.heads):hover, #nea .entry[open] .r { background:#eef6f8 }
+#nea .index { text-align:center; color:#647b8c; font-size:13px }
+#nea .label { display:flex; align-items:center; gap:8px; font-weight:600; line-height:1.35 }
+#nea .label:before { content:''; width:6px; height:6px; border:solid #6c8496; border-width:0 1.5px 1.5px 0; transform:rotate(-45deg); flex:none }
+#nea .entry[open] .label:before { transform:rotate(45deg) }
+#nea .track { position:relative; height:44px; display:flex; align-items:center }
+#nea .gridline { position:absolute; inset-block:0; border-left:1px dashed #dce6eb }
+#nea .bar { display:block; z-index:1; min-width:1px; height:19px; background:#397497; border-radius:1px 5px 5px 1px }
+#nea .top .bar { background:#163e58 }
+#nea .cn .bar { background:#0b8a86 }
+#nea .cn :is(.label,.num) { color:#006d69 }
+#nea .num { text-align:right; font-weight:650 }
+#nea .share { text-align:right; font-size:13px; color:var(--dim); padding-right:3px }
+#nea .breakdown { margin:3px 0 12px 35px; padding:10px 20px; border-left:2px solid #aed6db; background:#f7fafb; max-height:290px; overflow:auto; font-size:14px }
+#nea .breakdown p { margin:0 0 5px; color:var(--dim) }
+#nea .station { display:grid; grid-template-columns:38px 1fr auto; gap:10px; align-items:baseline; border-top:1px solid #e6edef; padding:4px 0 }
+#nea .station span { overflow-wrap:anywhere }
+#nea #misc { margin-top:15px; padding-top:12px; border-top:1px solid var(--line) }
+#nea #misc:empty {display:none}
+#nea .notes { padding:19px 3.6%; margin:16px 0; border-radius:16px; background:#ffffffa6 }
+#nea .notes summary { font-weight:600 }
+#nea .notes summary:after { content:'+'; float:right }
+#nea .notes[open] summary:after { content:'−' }
+#nea .sources { display:flex; flex-wrap:wrap; gap:6px 24px; margin-top:12px; font-size:14px }
+#nea .sources a { text-decoration:underline; text-underline-offset:3px }
+#nea #credit { font-size:13px; text-align:center }
+@media(max-width:780px){
+ .site-main:has(#nea) {padding-top:1rem}
+ #nea .sky { min-height:207px }
+ #nea .orbits {right:-60px;opacity:.65}
+ #nea .sky-copy {padding:24px 5%}
+ #nea .r { grid-template-columns:24px 108px 1fr 57px 56px; gap:6px }
+ #nea .toolbar {padding:14px 0}
+ #nea .section-line {margin:16px 0}
+}
+@media(max-width:600px){
+ .site-shell:has(#nea) .site-header__inner{padding:8px 0; gap:6px}
+ .site-shell:has(#nea) .brand{flex-direction:row;align-items:center;gap:10px}
+ .site-shell:has(#nea) .nav__link{padding:6px 4px;font-size:14px}
+ #nea .sky { border-radius:17px }
+ #nea .orbits {width:180px; height:153px; top:auto; bottom:0; right:-43px; opacity:.48}
+ #nea .sky-copy { padding:23px 17px }
+ #nea .sky-kicker { font-size:10px; letter-spacing:.1em }
+ #nea #language { top:13px;right:12px;padding:3px 8px }
+ #nea h1 {margin:10px 0 14px; font-size:25px}
+ #nea #headline,#nea #interval {font-size:13px}
+ #nea #interval {margin-left:0;flex-basis:100%}
+ #nea .dates,#nea .radios {width:100%; justify-content:space-between; gap:3px}
+ #nea .dates select {padding:5px;flex:auto;min-width:0}
+ #nea .dates :is(#back,#next) {width:30px}
+ #nea .dates #latest {padding:4px}
+ #nea .radios button{flex:1;padding:6px}
+ #nea .actions :is(button,select){padding:4px 7px}
+ #nea h2 {font-size:17px}
+ #nea #hint {font-size:12px}
+ #nea .r {grid-template-columns:18px 65px 1fr 44px 47px; gap:4px}
+ #nea .r:not(.heads) {font-size:13px}
+ #nea .share,#nea .heads,#nea .index,#nea .tick {font-size:11px;padding:0}
+ #nea .label {gap:4px; font-size:12px}
+ #nea .bar {height:15px}
+ #nea .breakdown {margin-left:4px; padding:9px; font-size:12px}
+ #nea .station {grid-template-columns:30px 1fr auto;gap:6px}
+}

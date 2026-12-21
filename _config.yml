@@ -22,6 +22,9 @@ navigation:
   - title: Research
     url: /research/
     key: research
+  - title: NEA
+    url: /nea/
+    key: nea
   - title: CV
     url: /cv/
     key: cv

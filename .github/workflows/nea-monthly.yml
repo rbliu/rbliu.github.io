@@ -1,0 +1,44 @@
+name: NEA monthly update
+on:
+  schedule:
+    # 11:23 Beijing time on the first of every month (03:23 UTC).
+    - cron: '23 3 1 * *'
+  workflow_dispatch:
+
+concurrency:
+  group: nea-monthly
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test the published catalog and attribution rules
+        run: python3 -m unittest discover -s _nea
+      - name: Retrieve the MPC release and reconcile all months against SQLite
+        run: |
+          python3 _nea/update.py --db "$RUNNER_TEMP/nea.sqlite"
+          python3 -m unittest discover -s _nea
+      - name: Save the public totals
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- nea/data.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh NEA discovery counts through $(jq -r .cutoff nea/data.json)"
+            git push origin HEAD:master
+          fi
+      - name: Request a GitHub Pages build for the branch source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - name: Record the release and any unassigned projects
+        run: |
+          jq -r '"Through \(.cutoff) — \(.total) NEAs, rules v\(.rules)\n", (.pending[] | "- \(.[0]) (\(.[2]))")' nea/data.json >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,1905 @@
+{
+  "version": "1.0.0",
+  "objects": {
+    "2020 FB7": {
+      "st": "247",
+      "region": "俄罗斯",
+      "basis": "A. Lapshin 流动观测",
+      "url": "https://www.minorplanetcenter.net/mpec/K20/K20G71.html"
+    },
+    "2023 MV2": {
+      "st": "Q62",
+      "region": "欧洲",
+      "basis": "法国观测团队使用澳大利亚远程设备",
+      "url": "https://saf-astronomie.fr/decouverte-dun-asteroide-de-type-apollo/"
+    },
+    "2024 QS": {
+      "st": "Q62",
+      "region": "俄罗斯",
+      "basis": "F. D. Romanov 使用澳大利亚远程设备",
+      "url": "https://www.minorplanetcenter.net/mpec/K24/K24Q53.html"
+    },
+    "2015 UM67": {
+      "st": "K95",
+      "region": "俄罗斯",
+      "basis": "2015 UM67 按国际天文学联合会正式发现记录归俄方 MASTER-SAAO 团队，MPC 原表名称另记为 WISE",
+      "url": "https://www.wgsbn-iau.org/files/Bulletins/V003/WGSBNBull_V003_008.pdf#page=17"
+    },
+    "2010 TM3": {
+      "st": "J75",
+      "region": "美国",
+      "basis": "MPC 已编号小行星第 515082 号的发现地点为 Palomar",
+      "url": "https://www.minorplanetcenter.net/iau/lists/NumberedMPs515001.html"
+    }
+  },
+  "projects": {
+    "Mt. Lemmon Survey": "美国",
+    "Mount Lemmon Survey": "美国",
+    "University of Arizona Mt. Lemmon Survey": "美国",
+    "Pan-STARRS 1": "美国",
+    "Pan-STARRS 2": "美国",
+    "CSS": "美国",
+    "University of Arizona CSS": "美国",
+    "Spacewatch": "美国",
+    "LPL/Spacewatch II": "美国",
+    "LINEAR": "美国",
+    "Sloan Digital Sky Survey": "美国",
+    "SDSS Collaboration": "美国",
+    "Siding Spring Survey": "美国",
+    "WISE": "美国",
+    "NEAT": "美国",
+    "LONEOS": "美国",
+    "Space Surveillance Telescope": "美国",
+    "Zwicky Transient Facility": "美国",
+    "Palomar Transient Factory": "美国",
+    "DECam NEO Survey": "美国",
+    "Cerro Tololo-DECam": "美国",
+    "Bok NEO Survey": "美国",
+    "JPL SynTrack Robotic Telescope, Auberry": "美国",
+    "JPL SynTrack Robotic Telescope 2, Auberry": "美国",
+    "ATLAS-MLO": "美国",
+    "ATLAS-HKO": "美国",
+    "ATLAS Chile, Rio Hurtado": "美国",
+    "ATLAS South Africa, Sutherland": "美国",
+    "Simonyi Survey Telescope, Rubin Observatory": "美国",
+    "TESS": "美国",
+    "Kepler": "美国",
+    "Nancy Grace Roman Space Telescope": "美国",
+    "ESA OGS": "欧洲",
+    "ESA Optical Ground Station, Tenerife": "欧洲",
+    "EURONEAR": "欧洲",
+    "OAM": "欧洲",
+    "OAM Observatory": "欧洲",
+    "ATLAS-TDO": "欧洲",
+    "MAPS, San Pedro de Atacama": "欧洲",
+    "Proxima Centauri Observatory, Valdin": "欧洲",
+    "Uppsala-DLR Asteroid Survey": "欧洲",
+    "PMO NEO Survey Program": "中国",
+    "Purple Mountain Observatory, XuYi Station": "中国",
+    "WFST, Lenghu": "中国",
+    "Beijing Schmidt CCD Asteroid Program": "中国",
+    "Beijing Schmidt CCD Asteroid Pr": "中国",
+    "LUSS": "中国",
+    "MARGO, Nauchnyi": "俄罗斯",
+    "G. Borisov": "俄罗斯",
+    "MASTER-II": "俄罗斯",
+    "ISON-NM Observatory, Mayhill": "俄罗斯",
+    "ISON-SSO Observatory, Siding Spring": "俄罗斯",
+    "SONEAR": "巴西",
+    "SONEAR Observatory, Oliveira": "巴西",
+    "SONEAR 2 Observatory, Belo Horizonte": "巴西",
+    "Morocco Oukaimeden Sky Survey": "国际合作",
+    "IRAS": "国际合作",
+    "Korea Microlensing Telescope Network-SAAO": "韩国",
+    "Korea Microlensing Telescope Network-SSO": "韩国",
+    "Korea Microlensing Telescope Network-CTIO": "韩国",
+    "BATTeRS": "日本"
+  },
+  "stations": {
+    "010": {
+      "region": "欧洲",
+      "basis": "法国台站的历史观测，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_010.html",
+      "labels": [
+        "Pollas, C.",
+        "C. Pollas",
+        "Helin, E. F., Barucci, M. A.",
+        "Maury, A."
+      ]
+    },
+    "012": {
+      "region": "欧洲",
+      "basis": "比利时于克勒历史台站",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_012.html",
+      "labels": [
+        "Delporte, E.",
+        "Arend, S. J.",
+        "Elst, E. W., Debehogne, H."
+      ]
+    },
+    "024": {
+      "region": "欧洲",
+      "basis": "德国台站的历史观测，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_024.html",
+      "labels": [
+        "Reinmuth, K.",
+        "Wolf, M. F."
+      ]
+    },
+    "026": {
+      "region": "欧洲",
+      "basis": "瑞士台站的历史观测",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_026.html",
+      "labels": [
+        "Wild, P."
+      ]
+    },
+    "029": {
+      "region": "欧洲",
+      "basis": "德国台站的历史观测，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_029.html",
+      "labels": [
+        "Baade, W.",
+        "Kohoutek, L."
+      ]
+    },
+    "033": {
+      "region": "欧洲",
+      "basis": "德国台站的历史观测，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_033.html",
+      "labels": [
+        "Karl Schwarzschild Observatory, Tautenburg"
+      ]
+    },
+    "045": {
+      "region": "欧洲",
+      "basis": "奥地利历史观测",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_045.html",
+      "labels": [
+        "Palisa, J."
+      ]
+    },
+    "046": {
+      "region": "欧洲",
+      "basis": "捷克台站及 KLENOT 巡天",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_046.html",
+      "labels": [
+        "Mrkos, A.",
+        "Brozek, L."
+      ]
+    },
+    "049": {
+      "region": "欧洲",
+      "basis": "乌普萨拉与德国航空航天中心的合作巡天",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_049.html",
+      "labels": [
+        "Uppsala-DLR Asteroid Survey"
+      ]
+    },
+    "069": {
+      "region": "欧洲",
+      "basis": "立陶宛和拉脱维亚团队",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_069.html",
+      "labels": [
+        "Cernis, K., Eglitis, I."
+      ]
+    },
+    "071": {
+      "region": "欧洲",
+      "basis": "保加利亚和比利时合作团队",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_071.html",
+      "labels": [
+        "Elst, E. W., Shkodrov, V. G."
+      ]
+    },
+    "074": {
+      "region": "欧洲",
+      "basis": "按德国天文学家 Hoffmeister 的南非观测项目暂归欧洲",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_074.html",
+      "labels": [
+        "Hoffmeister, C."
+      ]
+    },
+    "078": {
+      "region": "南非",
+      "basis": "约翰内斯堡历史台站，按台站归类，早期跨国观测未拆分",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_078.html",
+      "labels": [
+        "Hertzsprung, E.",
+        "Johnson, E. L."
+      ]
+    },
+    "095": {
+      "region": "俄罗斯",
+      "basis": "按 S. Nazarov 所属的俄科学院研究团队归类",
+      "url": "https://crao.ru/ru/departments/library/publications?id=195",
+      "labels": [
+        "Crimea-Nauchnyi",
+        "G. Borisov",
+        "Chernykh, L. I.",
+        "Karachkina, L. G."
+      ]
+    },
+    "104": {
+      "region": "欧洲",
+      "basis": "意大利台站的历史观测",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_104.html",
+      "labels": [
+        "Boattini, A., Tombelli, M."
+      ]
+    },
+    "106": {
+      "region": "欧洲",
+      "basis": "斯洛文尼亚 Crni Vrh 项目",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_106.html",
+      "labels": [
+        "Crni Vrh",
+        "Maticic, S.",
+        "Mikuz, H.",
+        "S. Maticic",
+        "H. Mikuz",
+        "J. Skvarc",
+        "J. Skvarč",
+        "K. Cernis, J. Zdanavicius",
+        "Mikuz, B.",
+        "S. Maticic, J. Skvarc",
+        "S. Matičič",
+        "Skvarc, J.",
+        "Spacewatch"
+      ]
+    },
+    "113": {
+      "region": "欧洲",
+      "basis": "德国台站的历史观测，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_113.html",
+      "labels": [
+        "Knofel, A."
+      ]
+    },
+    "114": {
+      "region": "俄罗斯",
+      "basis": "Kryachko 在俄罗斯的观测",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_114.html",
+      "labels": [
+        "T. V. Kryachko"
+      ]
+    },
+    "118": {
+      "region": "欧洲",
+      "basis": "斯洛伐克莫德拉天文台",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_118.html",
+      "labels": [
+        "Astronomical and Geophysical Observatory, Modra",
+        "Š. Gajdoš"
+      ]
+    },
+    "119": {
+      "region": "俄罗斯",
+      "basis": "2021 UL17 按俄方 Elenin 团队归类，使用格鲁吉亚设备",
+      "url": "https://integral-russia.ru/2025/12/11/reshena-li-problema-svoevremennogo-obnaruzheniya-asteroidnoj-opasnosti-rasskaz-professionala/",
+      "labels": [
+        "Abastuman"
+      ]
+    },
+    "120": {
+      "region": "欧洲",
+      "basis": "克罗地亚维什尼扬天文台",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_120.html",
+      "labels": [
+        "Korlevic, K."
+      ]
+    },
+    "122": {
+      "region": "欧洲",
+      "basis": "法国台站的历史观测，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_122.html",
+      "labels": [
+        "Pises Observatory"
+      ]
+    },
+    "152": {
+      "region": "欧洲",
+      "basis": "立陶宛莫莱泰天文台",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_152.html",
+      "labels": [
+        "K. Cernis, J. Zdanavicius"
+      ]
+    },
+    "185": {
+      "region": "欧洲",
+      "basis": "瑞士台站的历史观测",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_185.html",
+      "labels": [
+        "Ory, M."
+      ]
+    },
+    "198": {
+      "region": "欧洲",
+      "basis": "德国台站的历史观测，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_198.html",
+      "labels": [
+        "R. Apitzsch"
+      ]
+    },
+    "221": {
+      "region": "欧洲",
+      "basis": "德国 IAS 协会在纳米比亚的观测，观测者为 D. Husar",
+      "url": "https://www.minorplanetcenter.net/mpec/K22/K22N27.html",
+      "labels": [
+        "IAS Observatory, Hakos"
+      ]
+    },
+    "240": {
+      "region": "欧洲",
+      "basis": "德国台站的历史观测，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_240.html",
+      "labels": [
+        "Herrenberg Sternwarte"
+      ]
+    },
+    "246": {
+      "region": "欧洲",
+      "basis": "捷克台站及 KLENOT 巡天",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_246.html",
+      "labels": [
+        "Klet Observatory-KLENOT"
+      ]
+    },
+    "247": {
+      "region": "待核实",
+      "basis": "流动观测者代码，按天体编号逐条核实",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_247.html",
+      "labels": [
+        "Roving Observer"
+      ]
+    },
+    "289": {
+      "region": "美国",
+      "basis": "NASA 罗曼空间望远镜",
+      "url": "https://roman.gsfc.nasa.gov/",
+      "labels": [
+        "Nancy Grace Roman Space Telescope"
+      ]
+    },
+    "290": {
+      "region": "欧洲",
+      "basis": "立陶宛与梵蒂冈天文台团队，使用在美国的 VATT",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_290.html",
+      "labels": [
+        "K. Cernis, R. P. Boyle"
+      ]
+    },
+    "291": {
+      "region": "美国",
+      "basis": "亚利桑那大学 Spacewatch",
+      "url": "https://spacewatch.lpl.arizona.edu/",
+      "labels": [
+        "Spacewatch",
+        "LPL/Spacewatch II",
+        "Mt. Lemmon Survey",
+        "Pan-STARRS 1"
+      ]
+    },
+    "300": {
+      "region": "日本",
+      "basis": "美星空间防卫中心 BATTeRS 巡天",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_300.html",
+      "labels": [
+        "BATTeRS"
+      ]
+    },
+    "304": {
+      "region": "美国",
+      "basis": "按美国卡内基科学研究所运营的智利拉斯坎帕纳斯天文台归类",
+      "url": "https://www.lco.cl/",
+      "labels": [
+        "Las Campanas Observatory"
+      ]
+    },
+    "309": {
+      "region": "欧洲",
+      "basis": "欧洲南方天文台在智利的观测站",
+      "url": "https://www.eso.org/public/about-eso/",
+      "labels": [
+        "Cerro Paranal",
+        "A. Boattini, G. D'Abramo"
+      ]
+    },
+    "327": {
+      "region": "中国",
+      "basis": "北京施密特 CCD 小行星计划",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_327.html",
+      "labels": [
+        "Beijing Schmidt CCD Asteroid Pr",
+        "Beijing Schmidt CCD Asteroid Program"
+      ]
+    },
+    "333": {
+      "region": "美国",
+      "basis": "按 Yeung 的美国独立台站归类，个人科研机构关联不确定",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_333.html",
+      "labels": [
+        "W. K. Y. Yeung",
+        "Yeung, W. K. Y."
+      ]
+    },
+    "372": {
+      "region": "日本",
+      "basis": "日本独立观测者及本地台站",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_372.html",
+      "labels": [
+        "Seki, T."
+      ]
+    },
+    "381": {
+      "region": "日本",
+      "basis": "东京大学木曾观测所",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_381.html",
+      "labels": [
+        "Tokyo-Kiso",
+        "Hasegawa, T."
+      ]
+    },
+    "385": {
+      "region": "日本",
+      "basis": "日本独立观测者及本地台站",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_385.html",
+      "labels": [
+        "Urata, T."
+      ]
+    },
+    "391": {
+      "region": "日本",
+      "basis": "日本独立观测者及本地台站",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_391.html",
+      "labels": [
+        "Koishikawa, M."
+      ]
+    },
+    "399": {
+      "region": "日本",
+      "basis": "日本独立观测者及本地台站",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_399.html",
+      "labels": [
+        "Ueda, S., Kaneda, H."
+      ]
+    },
+    "400": {
+      "region": "日本",
+      "basis": "日本独立观测者及本地台站",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_400.html",
+      "labels": [
+        "K. Endate, K. Watanabe"
+      ]
+    },
+    "402": {
+      "region": "日本",
+      "basis": "日本独立观测者及本地台站",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_402.html",
+      "labels": [
+        "Sugie, A."
+      ]
+    },
+    "408": {
+      "region": "日本",
+      "basis": "日本独立观测者及本地台站",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_408.html",
+      "labels": [
+        "Nyukasa"
+      ]
+    },
+    "411": {
+      "region": "日本",
+      "basis": "日本独立观测者及本地台站",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_411.html",
+      "labels": [
+        "Kobayashi, T."
+      ]
+    },
+    "413": {
+      "region": "澳大利亚",
+      "basis": "赛丁泉历史观测，区别于 E12 美澳巡天",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_413.html",
+      "labels": [
+        "McNaught, R. H.",
+        "Garradd, G. J.",
+        "Hartley, M.",
+        "Bus, S. J.",
+        "K. S. Russell",
+        "McNaught, R. H., McKenzie, P.",
+        "Parker, Q. A.",
+        "R. H. McNaught",
+        "Waldron, J. D."
+      ]
+    },
+    "428": {
+      "region": "澳大利亚",
+      "basis": "澳大利亚 Reedy Creek 台站",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_428.html",
+      "labels": [
+        "J. Broughton",
+        "Broughton, J.",
+        "LINEAR"
+      ]
+    },
+    "446": {
+      "region": "美国",
+      "basis": "美国本土独立台站，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_446.html",
+      "labels": [
+        "McClusky, J. V."
+      ]
+    },
+    "461": {
+      "region": "欧洲",
+      "basis": "匈牙利康科伊天文台观测基地",
+      "url": "https://piszkesteto.konkoly.hu/",
+      "labels": [
+        "K. Sarneczky",
+        "K. Sarneczky, A. Karpati",
+        "K. Sarneczky, S. Kurti",
+        "K. Sárneczky, J. Kelemen",
+        "San Marcello",
+        "University of Szeged, Piszkesteto Stn. (Konkol"
+      ]
+    },
+    "493": {
+      "region": "欧洲",
+      "basis": "西班牙台站或欧洲合作观测",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_493.html",
+      "labels": [
+        "Birkle, K., Hopp, U.",
+        "Calar Alto",
+        "F. Hormuth"
+      ]
+    },
+    "500": {
+      "region": "国际合作",
+      "basis": "两颗为美国、荷兰、英国合作的 IRAS 卫星发现。地心代码本身不代表国别",
+      "url": "https://www.jpl.nasa.gov/missions/infrared-astronomical-satellite-iras/",
+      "labels": [
+        "IRAS"
+      ]
+    },
+    "511": {
+      "region": "欧洲",
+      "basis": "法国台站的历史观测，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_511.html",
+      "labels": [
+        "F. Dossin"
+      ]
+    },
+    "548": {
+      "region": "欧洲",
+      "basis": "德国台站的历史观测，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_548.html",
+      "labels": [
+        "Witt, G."
+      ]
+    },
+    "557": {
+      "region": "欧洲",
+      "basis": "捷克台站及 KLENOT 巡天",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_557.html",
+      "labels": [
+        "L. Sarounova",
+        "P. Kusnirak"
+      ]
+    },
+    "561": {
+      "region": "欧洲",
+      "basis": "匈牙利康科伊天文台观测基地",
+      "url": "https://piszkesteto.konkoly.hu/",
+      "labels": [
+        "Lovas, M."
+      ]
+    },
+    "566": {
+      "region": "美国",
+      "basis": "NASA 喷气推进实验室 NEAT 项目",
+      "url": "https://cneos.jpl.nasa.gov/about/search_program.html",
+      "labels": [
+        "NEAT"
+      ]
+    },
+    "568": {
+      "region": "美国",
+      "basis": "按夏威夷大学团队为主的历史观测归类，部分国际合作归属为估计",
+      "url": "https://people.ifa.hawaii.edu/faculty/bio/richard-wainscoat/",
+      "labels": [
+        "Maunakea",
+        "Tholen, D. J.",
+        "D. J. Tholen",
+        "Tholen, D. J., Whiteley, R. J.",
+        "D. J. Tholen, R. J. Whiteley",
+        "R. J. Wainscoat, M. Micheli",
+        "B. Bolin, M. Micheli",
+        "Balam, D. D.",
+        "Connors, M., Veillet, C.",
+        "D. C. Jewitt",
+        "D. C. Jewitt, S. S. Sheppard",
+        "M. Micheli",
+        "M. Micheli, R. J. Wainscoat",
+        "Pan-STARRS 1",
+        "R. J. Whiteley",
+        "Sheppard, S. S.",
+        "Veillet, C."
+      ]
+    },
+    "595": {
+      "region": "欧洲",
+      "basis": "意大利台站的历史观测",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_595.html",
+      "labels": [
+        "Farra d'Isonzo"
+      ]
+    },
+    "599": {
+      "region": "欧洲",
+      "basis": "意大利 CINEOS 巡天",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_599.html",
+      "labels": [
+        "CINEOS"
+      ]
+    },
+    "608": {
+      "region": "美国",
+      "basis": "NASA 喷气推进实验室 NEAT 项目",
+      "url": "https://cneos.jpl.nasa.gov/about/search_program.html",
+      "labels": [
+        "NEAT"
+      ]
+    },
+    "620": {
+      "region": "欧洲",
+      "basis": "西班牙台站或欧洲合作观测",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_620.html",
+      "labels": [
+        "OAM"
+      ]
+    },
+    "621": {
+      "region": "欧洲",
+      "basis": "德国台站的历史观测，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_621.html",
+      "labels": [
+        "W. Bickel",
+        "Bickel, W."
+      ]
+    },
+    "644": {
+      "region": "美国",
+      "basis": "NASA 喷气推进实验室 NEAT 项目",
+      "url": "https://cneos.jpl.nasa.gov/about/search_program.html",
+      "labels": [
+        "NEAT"
+      ]
+    },
+    "661": {
+      "region": "加拿大",
+      "basis": "加拿大卡尔加里大学罗思尼天体物理台",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_661.html",
+      "labels": [
+        "R. D. Cardinal"
+      ]
+    },
+    "662": {
+      "region": "美国",
+      "basis": "美国利克天文台",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_662.html",
+      "labels": [
+        "Wirtanen, C. A.",
+        "Klemola, A. R."
+      ]
+    },
+    "673": {
+      "region": "美国",
+      "basis": "美国喷气推进实验室桌山观测站",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_673.html",
+      "labels": [
+        "J. W. Young"
+      ]
+    },
+    "675": {
+      "region": "美国",
+      "basis": "帕洛马天文台历史巡天及个人发现，跨团队时以台站为默认",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_675.html",
+      "labels": [
+        "Helin, E. F.",
+        "Shoemaker, C. S., Shoemaker, E.",
+        "Shoemaker, C. S.",
+        "Helin, E. F., Lawrence, K. J.",
+        "Kowal, C. T.",
+        "Mueller, J. E.",
+        "Helin, E. F., Alu, J.",
+        "Lawrence, K. J., Helin, E. F.",
+        "van Houten, C. J., van Houten-G",
+        "Alu, J.",
+        "C. S. Shoemaker",
+        "Gehrels, T.",
+        "Helin, E. F., Shoemaker, E. M.",
+        "Holt, H. E., Thomas, N. G.",
+        "Maury, A.",
+        "Phinney, J.",
+        "A. Maury",
+        "Alu, J., Helin, E. F.",
+        "Alu, J., Lawrence, K. J.",
+        "Baade, W.",
+        "Bus, S. J., Helin, E. F.",
+        "C. J. van Houten, I. van Houten-Groeneveld, T. Gehrels",
+        "C. S. Shoemaker, E. M. Shoemake",
+        "Dunbar, R. S.",
+        "Dunbar, R. S., Barucci, M. A.",
+        "E. F. Helin, J. Alu",
+        "E. F. Helin, K. J. Lawrence",
+        "Helin, E. F., Dunbar,  R. S.",
+        "Helin, E. F., Dunbar, R. S.",
+        "Helin, E. F., Roman, B.",
+        "Helin, E. F., Rose, P.",
+        "Holt, H. E.",
+        "Holt, H. E., Brown, J. A.",
+        "J. E. Mueller, A. Maury",
+        "K. J. Lawrence, E. F. Helin",
+        "Lawrence, K. J.",
+        "Mueller, J. E., Mendenhall, J.",
+        "Phinney, J., Mueller, J. E.",
+        "Roman, B.",
+        "Roman, B., Helin, E. F.",
+        "Rose, P.",
+        "Singer-Brewster, S.",
+        "Swanson, S. R., Helin, E. F.",
+        "Wilson, A. G.",
+        "Wilson, A. G., Minkowski, R.",
+        "Wilson, A. G., Wallenquist, A."
+      ]
+    },
+    "678": {
+      "region": "美国",
+      "basis": "按美国亚利桑那州 Juels 台站暂归类，含巴西合作者",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_678.html",
+      "labels": [
+        "Juels, C. W., Holvorcem, P. R."
+      ]
+    },
+    "683": {
+      "region": "美国",
+      "basis": "美国本土独立台站，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_683.html",
+      "labels": [
+        "R. A. Tucker",
+        "Tucker, R. A."
+      ]
+    },
+    "688": {
+      "region": "美国",
+      "basis": "美国洛厄尔天文台",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_688.html",
+      "labels": [
+        "Thomas, N. G."
+      ]
+    },
+    "690": {
+      "region": "美国",
+      "basis": "美国洛厄尔天文台",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_690.html",
+      "labels": [
+        "Giclas, H. L."
+      ]
+    },
+    "691": {
+      "region": "美国",
+      "basis": "亚利桑那大学 Spacewatch 项目",
+      "url": "https://spacewatch.lpl.arizona.edu/",
+      "labels": [
+        "Spacewatch",
+        "Kitt Peak",
+        "Pan-STARRS 1",
+        "Mount Lemmon Survey",
+        "Mt. Lemmon Survey",
+        "Space Surveillance Telescope"
+      ]
+    },
+    "693": {
+      "region": "美国",
+      "basis": "美国卡特琳娜山历史观测",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_693.html",
+      "labels": [
+        "T. B. Spahr"
+      ]
+    },
+    "695": {
+      "region": "美国",
+      "basis": "基特峰历史观测按台站暂归类，含加美合作 SKADS 项目",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_695.html",
+      "labels": [
+        "Kitt Peak",
+        "SKADS",
+        "B. Gladman",
+        "Tucker, R. A., Tholen, D. J., B"
+      ]
+    },
+    "699": {
+      "region": "美国",
+      "basis": "洛厄尔天文台 LONEOS 项目",
+      "url": "https://cneos.jpl.nasa.gov/about/search_program.html",
+      "labels": [
+        "LONEOS",
+        "LINEAR",
+        "NEAT",
+        "Yeung, W. K. Y."
+      ]
+    },
+    "703": {
+      "region": "美国",
+      "basis": "亚利桑那大学 Catalina 巡天及 Bok 合作观测",
+      "url": "https://catalina.lpl.arizona.edu/",
+      "labels": [
+        "CSS",
+        "University of Arizona CSS",
+        "Mt. Lemmon Survey",
+        "Pan-STARRS 1",
+        "Spacewatch",
+        "Mount Lemmon Survey",
+        "WISE",
+        "LINEAR",
+        "Siding Spring Survey"
+      ]
+    },
+    "704": {
+      "region": "美国",
+      "basis": "麻省理工学院林肯实验室的 LINEAR 近地小行星巡天",
+      "url": "https://cneos.jpl.nasa.gov/about/search_program.html",
+      "labels": [
+        "LINEAR",
+        "CSS",
+        "Spacewatch",
+        "Mt. Lemmon Survey",
+        "Socorro",
+        "Bus, S. J.",
+        "NEAT",
+        "R. Weber",
+        "Siding Spring Survey",
+        "WISE"
+      ]
+    },
+    "705": {
+      "region": "美国",
+      "basis": "美国阿帕奇点天文台",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_705.html",
+      "labels": [
+        "G. A. Esquerdo, J. C. Barentine"
+      ]
+    },
+    "734": {
+      "region": "美国",
+      "basis": "美国堪萨斯州 Farpoint 天文台",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_734.html",
+      "labels": [
+        "Farpoint Observatory, Eskridge"
+      ]
+    },
+    "760": {
+      "region": "美国",
+      "basis": "美国印第安纳大学",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_760.html",
+      "labels": [
+        "Indiana University"
+      ]
+    },
+    "805": {
+      "region": "智利",
+      "basis": "圣地亚哥附近的 El Roble 历史台站，按智利台站暂归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_805.html",
+      "labels": [
+        "Gonzalez, L. E.",
+        "Torres, C."
+      ]
+    },
+    "807": {
+      "region": "美国",
+      "basis": "智利托洛洛山美洲际天文台按美方运营机构归类",
+      "url": "https://noirlab.edu/public/programs/ctio/",
+      "labels": [
+        "Cerro Tololo Observatory, La Serena"
+      ]
+    },
+    "808": {
+      "region": "阿根廷",
+      "basis": "阿根廷圣胡安历史观测按台站暂归类，含国际合作",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_808.html",
+      "labels": [
+        "Cesco, C. U., Samuel, A. G.",
+        "Gibson, J."
+      ]
+    },
+    "809": {
+      "region": "欧洲",
+      "basis": "欧洲南方天文台在智利的观测站",
+      "url": "https://www.eso.org/public/about-eso/",
+      "labels": [
+        "Schuster, H.-E.",
+        "A. Boattini, H. Scholl",
+        "Elst, E. W.",
+        "European Southern Observatory, La Silla",
+        "Boattini, A., Scholl, H.",
+        "Debehogne, H.",
+        "Lagerkvist, C.-I.",
+        "Mottola, S."
+      ]
+    },
+    "823": {
+      "region": "美国",
+      "basis": "美国本土独立台站，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_823.html",
+      "labels": [
+        "Amburgey, L. L."
+      ]
+    },
+    "858": {
+      "region": "美国",
+      "basis": "美国本土独立台站，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_858.html",
+      "labels": [
+        "F. B. Zoltowski"
+      ]
+    },
+    "883": {
+      "region": "日本",
+      "basis": "日本独立观测者及本地台站",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_883.html",
+      "labels": [
+        "Kizawa, M."
+      ]
+    },
+    "888": {
+      "region": "日本",
+      "basis": "日本独立观测者及本地台站",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_888.html",
+      "labels": [
+        "Oshima, Y."
+      ]
+    },
+    "896": {
+      "region": "日本",
+      "basis": "日本独立观测者及本地台站",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_896.html",
+      "labels": [
+        "Kushida, Y., Muramatsu, O."
+      ]
+    },
+    "910": {
+      "region": "欧洲",
+      "basis": "法德 ODAS 巡天",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_910.html",
+      "labels": [
+        "ODAS"
+      ]
+    },
+    "926": {
+      "region": "美国",
+      "basis": "美国亚利桑那州 Tenagra 台站及其合作项目",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_926.html",
+      "labels": [
+        "Tenagra II Observatory, Nogales",
+        "M. Schwartz, P. R. Holvorcem",
+        "Spacewatch",
+        "Tenagra II"
+      ]
+    },
+    "941": {
+      "region": "欧洲",
+      "basis": "西班牙台站或欧洲合作观测",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_941.html",
+      "labels": [
+        "Ferrando, R.",
+        "R. Ferrando"
+      ]
+    },
+    "950": {
+      "region": "欧洲",
+      "basis": "加那利群岛欧洲团队和 EURONEAR 巡天",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_950.html",
+      "labels": [
+        "EURONEAR",
+        "La Palma"
+      ]
+    },
+    "A44": {
+      "region": "欧洲",
+      "basis": "奥地利历史观测",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_A44.html",
+      "labels": [
+        "W. Ries"
+      ]
+    },
+    "A50": {
+      "region": "欧洲",
+      "basis": "乌克兰安德鲁希夫卡天文台",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_A50.html",
+      "labels": [
+        "Andrushivka Astronomical Observatory"
+      ]
+    },
+    "A77": {
+      "region": "欧洲",
+      "basis": "法国台站的历史观测，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_A77.html",
+      "labels": [
+        "F. Kugel"
+      ]
+    },
+    "B01": {
+      "region": "欧洲",
+      "basis": "德国台站的历史观测，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_B01.html",
+      "labels": [
+        "Taunus Observatory, Frankfurt"
+      ]
+    },
+    "B74": {
+      "region": "欧洲",
+      "basis": "西班牙台站或欧洲合作观测",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_B74.html",
+      "labels": [
+        "Bosch, J. M."
+      ]
+    },
+    "C41": {
+      "region": "俄罗斯",
+      "basis": "莫斯科大学 MASTER 机器人望远镜网络",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_C41.html",
+      "labels": [
+        "MASTER-II"
+      ]
+    },
+    "C51": {
+      "region": "美国",
+      "basis": "NASA WISE 与 NEOWISE 空间巡天",
+      "url": "https://science.nasa.gov/mission/neowise/",
+      "labels": [
+        "WISE",
+        "Spacewatch",
+        "CSS",
+        "Mount Lemmon Survey",
+        "Siding Spring Survey"
+      ]
+    },
+    "C55": {
+      "region": "美国",
+      "basis": "NASA 开普勒空间望远镜",
+      "url": "https://science.nasa.gov/mission/kepler/",
+      "labels": [
+        "Kepler"
+      ]
+    },
+    "C57": {
+      "region": "美国",
+      "basis": "NASA TESS 空间望远镜",
+      "url": "https://science.nasa.gov/mission/tess/",
+      "labels": [
+        "TESS"
+      ]
+    },
+    "C85": {
+      "region": "欧洲",
+      "basis": "西班牙台站或欧洲合作观测",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_C85.html",
+      "labels": [
+        "Observatorio Cala d'Hort, Ibiza"
+      ]
+    },
+    "C94": {
+      "region": "俄罗斯",
+      "basis": "莫斯科大学 MASTER 机器人望远镜网络",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_C94.html",
+      "labels": [
+        "P. Balanutsa",
+        "V. Lipunov"
+      ]
+    },
+    "C95": {
+      "region": "欧洲",
+      "basis": "法国台站的历史观测，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_C95.html",
+      "labels": [
+        "Haute Provence"
+      ]
+    },
+    "D00": {
+      "region": "俄罗斯",
+      "basis": "俄罗斯基斯洛沃茨克天文台",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_D00.html",
+      "labels": [
+        "ASC-Kislovodsk Observatory"
+      ]
+    },
+    "D29": {
+      "region": "中国",
+      "basis": "中科院紫金山天文台盱眙观测站",
+      "url": "https://www.pmo.cas.cn/",
+      "labels": [
+        "PMO NEO Survey Program",
+        "Purple Mountain Observatory, XuYi Station"
+      ]
+    },
+    "D35": {
+      "region": "中国",
+      "basis": "鹿林天文台与大陆合作者的 LUSS 项目",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_D35.html",
+      "labels": [
+        "LUSS"
+      ]
+    },
+    "E12": {
+      "region": "美国",
+      "basis": "美澳合办，按亚利桑那大学牵头的 Catalina 南天分支归类。台址在澳大利亚",
+      "url": "https://www.mso.anu.edu.au/annualReport/2005/RSAA_AR2005.pdf#page=32",
+      "labels": [
+        "Siding Spring Survey",
+        "CSS",
+        "Mount Lemmon Survey",
+        "Mt. Lemmon Survey",
+        "NEAT",
+        "Pan-STARRS 1",
+        "WISE"
+      ]
+    },
+    "E54": {
+      "region": "美国",
+      "basis": "美国 TransAstra 的 TKO 网络，含海外设备",
+      "url": "https://transastra.com/",
+      "labels": [
+        "TransAstra at Springbrook"
+      ]
+    },
+    "F51": {
+      "region": "美国",
+      "basis": "夏威夷大学 Pan-STARRS 计划",
+      "url": "https://people.ifa.hawaii.edu/faculty/bio/richard-wainscoat/",
+      "labels": [
+        "Pan-STARRS 1",
+        "Mt. Lemmon Survey",
+        "CSS",
+        "Mount Lemmon Survey",
+        "Spacewatch",
+        "SDSS Collaboration",
+        "WISE"
+      ]
+    },
+    "F52": {
+      "region": "美国",
+      "basis": "夏威夷大学 Pan-STARRS 计划",
+      "url": "https://people.ifa.hawaii.edu/faculty/bio/richard-wainscoat/",
+      "labels": [
+        "Pan-STARRS 2",
+        "Pan-STARRS 1",
+        "Spacewatch"
+      ]
+    },
+    "F84": {
+      "region": "欧洲",
+      "basis": "法属波利尼西亚本地独立发现，按法国海外领地归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_F84.html",
+      "labels": [
+        "N. Teamo"
+      ]
+    },
+    "G03": {
+      "region": "欧洲",
+      "basis": "匈牙利独立台站，T. Maróti 观测",
+      "url": "https://www.minorplanetcenter.net/mpec/K26/K26VH0.html",
+      "labels": [
+        "Capricornus Observatory, Csokako"
+      ]
+    },
+    "G32": {
+      "region": "俄罗斯",
+      "basis": "俄方 Oreshko 和 Kryachko 团队遥控智利设备",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_G32.html",
+      "labels": [
+        "Oreshko, A., Kryachko, T."
+      ]
+    },
+    "G37": {
+      "region": "美国",
+      "basis": "美国洛厄尔天文台",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_G37.html",
+      "labels": [
+        "Lowell Discovery Telescope"
+      ]
+    },
+    "G45": {
+      "region": "美国",
+      "basis": "林肯实验室 LINEAR 与 SST 项目新墨西哥州观测站",
+      "url": "https://www.ll.mit.edu/r-d/publications/sst-asteroid-search-performance-2014-2017",
+      "labels": [
+        "LINEAR",
+        "Space Surveillance Telescope, Atom Site",
+        "Space Surveillance Telescope",
+        "Mount Lemmon Survey",
+        "Schwartz, M., Holvorcem, P. R.",
+        "Spacewatch"
+      ]
+    },
+    "G78": {
+      "region": "美国",
+      "basis": "按 Yeung 的美国独立台站归类，个人科研机构关联不确定",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_G78.html",
+      "labels": [
+        "W. K. Y. Yeung",
+        "Yeung, W. K. Y."
+      ]
+    },
+    "G89": {
+      "region": "美国",
+      "basis": "美国本土独立台站，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_G89.html",
+      "labels": [
+        "J. Hobart"
+      ]
+    },
+    "G92": {
+      "region": "美国",
+      "basis": "美国本土独立台站，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_G92.html",
+      "labels": [
+        "Jarnac Observatory, Vail"
+      ]
+    },
+    "G96": {
+      "region": "美国",
+      "basis": "亚利桑那大学 Catalina 巡天及 Bok 合作观测",
+      "url": "https://catalina.lpl.arizona.edu/",
+      "labels": [
+        "Mt. Lemmon Survey",
+        "University of Arizona Mt. Lemmon Survey",
+        "Mount Lemmon Survey",
+        "Pan-STARRS 1",
+        "CSS",
+        "LINEAR",
+        "Spacewatch",
+        "Cerro Tololo-DECam",
+        "Micheli, M., Tholen, D. J.",
+        "PMO NEO Survey Program",
+        "Siding Spring Survey",
+        "Sloan Digital Sky Survey",
+        "WISE"
+      ]
+    },
+    "H15": {
+      "region": "俄罗斯",
+      "basis": "俄科学院凯尔迪什应用数学研究所管理的 ISON 国际观测网络",
+      "url": "https://science.nasa.gov/solar-system/comets/c-2012-s1-ison/",
+      "labels": [
+        "ISON-NM Observatory, Mayhill",
+        "Elenin, L.",
+        "L. Elenin"
+      ]
+    },
+    "H21": {
+      "region": "美国",
+      "basis": "美国天文研究观测站项目",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_H21.html",
+      "labels": [
+        "Astronomical Research Observatory, Westfield",
+        "R. Holmes, T. Vorobjov"
+      ]
+    },
+    "H27": {
+      "region": "美国",
+      "basis": "美国本土独立台站，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_H27.html",
+      "labels": [
+        "Moonglow Observatory, Warrensburg"
+      ]
+    },
+    "H36": {
+      "region": "美国",
+      "basis": "美国本土独立台站，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_H36.html",
+      "labels": [
+        "G. Hug"
+      ]
+    },
+    "H55": {
+      "region": "美国",
+      "basis": "美国天文研究观测站项目",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_H55.html",
+      "labels": [
+        "Astronomical Research Observatory, Charleston"
+      ]
+    },
+    "I08": {
+      "region": "阿根廷",
+      "basis": "按阿根廷 CASLEO 的 Cerro Burek 台站暂归类，含国际合作",
+      "url": "https://casleo.conicet.gov.ar/datos-utiles/",
+      "labels": [
+        "Cerro Burek",
+        "Alianza S4, Cerro Burek"
+      ]
+    },
+    "I16": {
+      "region": "欧洲",
+      "basis": "西班牙安达卢西亚天体物理研究所团队在智利的观测",
+      "url": "https://www.researchgate.net/publication/253802422_Comet_Observations_I16_IAA-AI_Atacama_San_Pedro_de_Atacama",
+      "labels": [
+        "IAA-AI Atacama, San Pedro de Atacama"
+      ]
+    },
+    "I41": {
+      "region": "美国",
+      "basis": "加州理工学院牵头的 ZTF",
+      "url": "https://www.ztf.caltech.edu/",
+      "labels": [
+        "Zwicky Transient Facility",
+        "Palomar Transient Factory",
+        "Pan-STARRS 1"
+      ]
+    },
+    "I52": {
+      "region": "美国",
+      "basis": "亚利桑那大学 Catalina 巡天及配套观测",
+      "url": "https://catalina.lpl.arizona.edu/about/history",
+      "labels": [
+        "Steward Observatory, Mt. Lemmon Station",
+        "Mt. Lemmon Survey"
+      ]
+    },
+    "I93": {
+      "region": "欧洲",
+      "basis": "法国台站的历史观测，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_I93.html",
+      "labels": [
+        "St Pardon de Conques"
+      ]
+    },
+    "J04": {
+      "region": "欧洲",
+      "basis": "ESA 近地天体协调中心项目，不归入台址国",
+      "url": "https://neo.ssa.esa.int/neocc-observing-facilities",
+      "labels": [
+        "ESA Optical Ground Station, Tenerife",
+        "ESA OGS"
+      ]
+    },
+    "J13": {
+      "region": "俄罗斯",
+      "basis": "F. D. Romanov 个人项目，使用位于西班牙的利物浦望远镜",
+      "url": "https://www.minorplanetcenter.net/mpec/K26/K26D07.html",
+      "labels": [
+        "La Palma-Liverpool Telescope"
+      ]
+    },
+    "J43": {
+      "region": "国际合作",
+      "basis": "摩洛哥、法国、瑞士合作，未指定单一主导国",
+      "url": "https://moss-observatory.org/observatory/team-members/",
+      "labels": [
+        "Oukaimeden Observatory, Marrakech",
+        "Morocco Oukaimeden Sky Survey",
+        "Pan-STARRS 1",
+        "Spacewatch"
+      ]
+    },
+    "J75": {
+      "region": "欧洲",
+      "basis": "西班牙马略卡天文台拉萨格拉巡天",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_J75.html",
+      "labels": [
+        "OAM Observatory, La Sagra",
+        "OAM",
+        "OAM Observatory",
+        "Observatorio Astronómico de Mal",
+        "Bus, S. J.",
+        "Spacewatch",
+        "WISE"
+      ]
+    },
+    "K19": {
+      "region": "欧洲",
+      "basis": "法国 C. Demeautis 主持的 PASTIS 项目",
+      "url": "https://iawn.net/documents/signatories/MPC-K19_statement.pdf",
+      "labels": [
+        "PASTIS Observatory, Banon",
+        "Demeautis, C."
+      ]
+    },
+    "K88": {
+      "region": "欧洲",
+      "basis": "匈牙利 Konkoly 天文研究所的 Piszkéstető 观测基地",
+      "url": "https://piszkesteto.konkoly.hu/",
+      "labels": [
+        "K. Sarneczky",
+        "GINOP-KHK, Piszkesteto",
+        "Sarneczky, K."
+      ]
+    },
+    "K95": {
+      "region": "俄罗斯",
+      "basis": "2015 UM67 按国际天文学联合会正式发现记录归俄方 MASTER-SAAO 团队，MPC 原表名称另记为 WISE",
+      "url": "https://www.wgsbn-iau.org/files/Bulletins/V003/WGSBNBull_V003_008.pdf#page=17",
+      "labels": [
+        "WISE"
+      ]
+    },
+    "L32": {
+      "region": "韩国",
+      "basis": "韩国天文研究院 KMTNet 在智利、澳大利亚和南非的设施",
+      "url": "https://www.kasi.re.kr/eng/pageView/88",
+      "labels": [
+        "Korea Microlensing Telescope Network-SAAO"
+      ]
+    },
+    "L51": {
+      "region": "俄罗斯",
+      "basis": "独立项目，按 G. Borisov 的科研机构关联暂归俄罗斯，不据台址判定",
+      "url": "https://sai.msu.ru/news/2016/09/27/borisov.html",
+      "labels": [
+        "MARGO, Nauchnyi",
+        "G. Borisov",
+        "Pan-STARRS 1"
+      ]
+    },
+    "L87": {
+      "region": "欧洲",
+      "basis": "瑞典 Duszanowicz 团队在纳米比亚的 Moonbase South 项目",
+      "url": "https://www.planetary.org/articles/announcing-the-2023-shoemaker-neo-grant-winners",
+      "labels": [
+        "Moonbase South Observatory, Hakos",
+        "G. Duszanowicz, J. Camarasa"
+      ]
+    },
+    "L96": {
+      "region": "俄罗斯",
+      "basis": "俄科学院凯尔迪什应用数学研究所管理的 ISON 国际观测网络",
+      "url": "https://science.nasa.gov/solar-system/comets/c-2012-s1-ison/",
+      "labels": [
+        "ISON-Byurakan Observatory"
+      ]
+    },
+    "M11": {
+      "region": "欧洲",
+      "basis": "法国台站的历史观测，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_M11.html",
+      "labels": [
+        "Novaastro Observatory, Banon"
+      ]
+    },
+    "M22": {
+      "region": "美国",
+      "basis": "夏威夷大学 ATLAS 四站，含南非和智利",
+      "url": "https://atlas.fallingstar.com/",
+      "labels": [
+        "ATLAS South Africa, Sutherland",
+        "ATLAS"
+      ]
+    },
+    "M57": {
+      "region": "欧洲",
+      "basis": "意大利 GAL Hassin 的广视场 Mufara 望远镜",
+      "url": "https://www.minorplanetcenter.net/mpec/K26/K26RL0.html",
+      "labels": [
+        "Wide-field Mufara Telescope, Isnello"
+      ]
+    },
+    "N56": {
+      "region": "中国",
+      "basis": "按甲马尔灯天文台 JIST 项目归类，有国际合作者",
+      "url": "https://astrostar.com.tw/plans.html",
+      "labels": [
+        "Jiama'erdeng Tianwentai JIST project, Ali, Tib"
+      ]
+    },
+    "N86": {
+      "region": "中国",
+      "basis": "星明天文台南山观测项目",
+      "url": "https://xjltp.china-vo.org/xmjs.html",
+      "labels": [
+        "Xingming Observatory-KATS, Nanshan"
+      ]
+    },
+    "N87": {
+      "region": "中国",
+      "basis": "中国科学院新疆天文台南山观测站",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_N87.html",
+      "labels": [
+        "Nanshan Station, Xinjiang Observatory"
+      ]
+    },
+    "N88": {
+      "region": "中国",
+      "basis": "星明天文台南山观测项目",
+      "url": "https://xjltp.china-vo.org/xmjs.html",
+      "labels": [
+        "Xingming Observatory #3, Nanshan"
+      ]
+    },
+    "N89": {
+      "region": "中国",
+      "basis": "星明天文台二号站",
+      "url": "https://xjltp.china-vo.org/xmjs.html",
+      "labels": [
+        "Xingming Observatory #2, Nanshan"
+      ]
+    },
+    "N94": {
+      "region": "中国",
+      "basis": "阿勒泰天文台观测团队",
+      "url": "https://www.minorplanetcenter.net/mpec/K26/K26XM1.html",
+      "labels": [
+        "Altay Astronomical Observatory"
+      ]
+    },
+    "O18": {
+      "region": "中国",
+      "basis": "中国科学技术大学与中科院紫金山天文台的墨子巡天望远镜",
+      "url": "https://www.pmo.cas.cn/xwdt2019/kyjz2019/202311/t20231124_6937220.html",
+      "labels": [
+        "WFST, Lenghu"
+      ]
+    },
+    "O42": {
+      "region": "中国",
+      "basis": "高美古双子天文台滇台合作项目",
+      "url": "https://www.lijiang.cn/article/166751.html",
+      "labels": [
+        "Gaomeigu Gemini Observatory, LiJiang"
+      ]
+    },
+    "O75": {
+      "region": "俄罗斯",
+      "basis": "俄科学院凯尔迪什应用数学研究所管理的 ISON 国际观测网络",
+      "url": "https://science.nasa.gov/solar-system/comets/c-2012-s1-ison/",
+      "labels": [
+        "ISON-Hureltogoot Observatory"
+      ]
+    },
+    "P07": {
+      "region": "美国",
+      "basis": "美澳共用设施，按 NASA 资助的 MIT LINEAR 小行星数据分析项目归类",
+      "url": "https://www.nasa.gov/wp-content/uploads/static/saa/domestic/32284_USSF_59_NASA_SMD_SST_Data_MOA_Final_fullysigned.pdf",
+      "labels": [
+        "Space Surveillance Telescope, HEH Station"
+      ]
+    },
+    "Q57": {
+      "region": "韩国",
+      "basis": "韩国天文研究院 KMTNet 在智利、澳大利亚和南非的设施",
+      "url": "https://www.kasi.re.kr/eng/pageView/88",
+      "labels": [
+        "Korea Microlensing Telescope Network-SSO"
+      ]
+    },
+    "Q60": {
+      "region": "俄罗斯",
+      "basis": "俄科学院凯尔迪什应用数学研究所管理的 ISON 国际观测网络",
+      "url": "https://science.nasa.gov/solar-system/comets/c-2012-s1-ison/",
+      "labels": [
+        "ISON-SSO Observatory, Siding Spring",
+        "L. Elenin",
+        "Pan-STARRS 2"
+      ]
+    },
+    "Q62": {
+      "region": "待核实",
+      "basis": "iTelescope 开放平台，主导国按具体发现者另行判断",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_Q62.html",
+      "labels": [
+        "iTelescope Observatory, Siding Spring"
+      ]
+    },
+    "Q63": {
+      "region": "美国",
+      "basis": "澳大利亚 LCO 设备，按夏威夷大学 J. D. Armstrong 项目归类",
+      "url": "https://www.minorplanetcenter.net/mpec/K26/K26X73.html",
+      "labels": [
+        "Siding Spring-LCO A"
+      ]
+    },
+    "Q66": {
+      "region": "日本",
+      "basis": "日本宇宙航空研究开发机构 JANESS-G 巡天在澳大利亚的设备",
+      "url": "https://www.spaceguard.or.jp/RSGC/results/sgr10pdfs/kuroda.pdf#page=6",
+      "labels": [
+        "Siding Spring-Janess-G, JAXA"
+      ]
+    },
+    "R17": {
+      "region": "欧洲",
+      "basis": "IAC 建设的 ATLAS-Teide，与夏威夷大学共同运行，按分站项目归类",
+      "url": "https://www.iac.es/es/ciencia-y-tecnologia/congresos-y-charlas/charlas/atlas-teide-iacs-robotic-facility-planetary-defense-and-transients",
+      "labels": [
+        "ATLAS-TDO"
+      ]
+    },
+    "R43": {
+      "region": "美国",
+      "basis": "美国 TransAstra 的 TKO 网络，含海外设备",
+      "url": "https://transastra.com/",
+      "labels": [
+        "TransAstra TKO at e-EYE"
+      ]
+    },
+    "T05": {
+      "region": "美国",
+      "basis": "夏威夷大学 ATLAS 四站，含南非和智利",
+      "url": "https://atlas.fallingstar.com/",
+      "labels": [
+        "ATLAS-HKO",
+        "ATLAS",
+        "ATLAS-HKO, Haleaka"
+      ]
+    },
+    "T08": {
+      "region": "美国",
+      "basis": "夏威夷大学 ATLAS 四站，含南非和智利",
+      "url": "https://atlas.fallingstar.com/",
+      "labels": [
+        "ATLAS-MLO",
+        "ATLAS",
+        "Space Surveillance Telescope"
+      ]
+    },
+    "T09": {
+      "region": "美国",
+      "basis": "日本 Subaru 望远镜，按 Sheppard 和 Tholen 的美国观测团队归类",
+      "url": "https://www.minorplanetcenter.net/mpec/K26/K26F68.html",
+      "labels": [
+        "D. J. Tholen",
+        "Subaru Telescope, Maunakea"
+      ]
+    },
+    "T14": {
+      "region": "美国",
+      "basis": "两颗均为夏威夷大学 R. Wainscoat 团队的 CFHT 观测",
+      "url": "https://www.minorplanetcenter.net/mpec/K26/K26N82.html",
+      "labels": [
+        "D. J. Tholen",
+        "Canada-France-Hawaii Telescope, Maunakea"
+      ]
+    },
+    "U62": {
+      "region": "美国",
+      "basis": "美国 TransAstra 的 TKO 网络，含海外设备",
+      "url": "https://transastra.com/",
+      "labels": [
+        "TransAstra TKO at SkiesAway"
+      ]
+    },
+    "U63": {
+      "region": "美国",
+      "basis": "美国本土独立台站，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_U63.html",
+      "labels": [
+        "Burnt Tree Hill Observatory, Cle Elum"
+      ]
+    },
+    "U68": {
+      "region": "美国",
+      "basis": "美国喷气推进实验室 SynTrack 项目",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/obs.html",
+      "labels": [
+        "JPL SynTrack Robotic Telescope, Auberry"
+      ]
+    },
+    "U74": {
+      "region": "美国",
+      "basis": "美国喷气推进实验室 SynTrack 项目",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/obs.html",
+      "labels": [
+        "JPL SynTrack Robotic Telescope 2, Auberry"
+      ]
+    },
+    "V00": {
+      "region": "美国",
+      "basis": "亚利桑那大学 Catalina 巡天及 Bok 合作观测",
+      "url": "https://catalina.lpl.arizona.edu/",
+      "labels": [
+        "Kitt Peak-Bok",
+        "Bok NEO Survey"
+      ]
+    },
+    "V03": {
+      "region": "美国",
+      "basis": "美国本土独立台站，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_V03.html",
+      "labels": [
+        "Rankin, D."
+      ]
+    },
+    "V06": {
+      "region": "美国",
+      "basis": "亚利桑那大学 Catalina 巡天及配套观测",
+      "url": "https://catalina.lpl.arizona.edu/about/history",
+      "labels": [
+        "CSS-Kuiper"
+      ]
+    },
+    "V11": {
+      "region": "美国",
+      "basis": "美国本土独立台站，按台站归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_V11.html",
+      "labels": [
+        "Saguaro Observatory, Tucson"
+      ]
+    },
+    "W16": {
+      "region": "美国",
+      "basis": "美国独立台站，M. Holbrook 观测",
+      "url": "https://www.minorplanetcenter.net/mpec/K26/K26WC4.html",
+      "labels": [
+        "Pleasant Groves Observatory",
+        "Holbrook, M."
+      ]
+    },
+    "W57": {
+      "region": "欧洲",
+      "basis": "欧洲航天局 TBT 项目在智利拉西拉的分站",
+      "url": "https://www.esa.int/Space_Safety/Planetary_Defence/Test_Bed_Telescopes",
+      "labels": [
+        "ESA TBT La Silla Observatory"
+      ]
+    },
+    "W68": {
+      "region": "美国",
+      "basis": "夏威夷大学 ATLAS 四站，含南非和智利",
+      "url": "https://atlas.fallingstar.com/",
+      "labels": [
+        "ATLAS Chile, Rio Hurtado",
+        "ATLAS"
+      ]
+    },
+    "W76": {
+      "region": "待核实",
+      "basis": "CHILESCOPE 远程设备，已知观测者 T. Kessler，主导国待核实",
+      "url": "https://www.minorplanetcenter.net/mpec/K25/K25W52.html",
+      "labels": [
+        "CHILESCOPE Observatory, Rio Hurtado"
+      ]
+    },
+    "W84": {
+      "region": "美国",
+      "basis": "两颗均由美国卡内基科学研究所的 S. Sheppard 在智利观测",
+      "url": "https://www.minorplanetcenter.net/mpec/K26/K26WG5.html",
+      "labels": [
+        "DECam",
+        "Cerro Tololo-DECam",
+        "DECam NEO Survey",
+        "ESA OGS",
+        "Linder, T., Holmes, R."
+      ]
+    },
+    "W86": {
+      "region": "欧洲",
+      "basis": "2021 PO41 按 Thuillot 的法国团队归类，使用智利设备",
+      "url": "https://www.minorplanetcenter.net/mpec/K21/K21Q90.html",
+      "labels": [
+        "Cerro Tololo-LCO B"
+      ]
+    },
+    "W93": {
+      "region": "韩国",
+      "basis": "韩国天文研究院 KMTNet 在智利、澳大利亚和南非的设施",
+      "url": "https://www.kasi.re.kr/eng/pageView/88",
+      "labels": [
+        "Korea Microlensing Telescope Network-CTIO"
+      ]
+    },
+    "W94": {
+      "region": "欧洲",
+      "basis": "法国 MAPS 观测团队，使用智利设备，有美国软件合作",
+      "url": "https://www.spaceobs.com/Blog-de-Alain-Maury/Comete-C-2026-A1-MAPS",
+      "labels": [
+        "MAPS, San Pedro de Atacama",
+        "Maury, A., Attard, G."
+      ]
+    },
+    "W95": {
+      "region": "欧洲",
+      "basis": "2022 PB 收录在法国 MAPS 团队发现清单，使用巴拿马合作者的智利设备",
+      "url": "https://www.spaceobs.com/fr/Blog-de-Alain-Maury/Recherche/Decouvertes-de-MAPS",
+      "labels": [
+        "Observatorio Panameno, San Pedro de Atacama"
+      ]
+    },
+    "W97": {
+      "region": "欧洲",
+      "basis": "2026 XS9 的观测者是 Maury、Attard、Signoret，归入 MAPS 团队",
+      "url": "https://www.minorplanetcenter.net/mpec/K26/K26Y13.html",
+      "labels": [
+        "Atacama Desert Observatory, San Pedro de Ataca"
+      ]
+    },
+    "X03": {
+      "region": "欧洲",
+      "basis": "按 Meunier 与 Bernasconi 的法国团队归类，使用智利设备",
+      "url": "https://www.minorplanetcenter.net/mpec/K26/K26VW1.html",
+      "labels": [
+        "Observatoire SADR, Poroto"
+      ]
+    },
+    "X05": {
+      "region": "美国",
+      "basis": "美国 NSF 和 DOE 支持的 Rubin 巡天，台址在智利",
+      "url": "https://rubinobservatory.org/",
+      "labels": [
+        "Simonyi Survey Telescope, Rubin Observatory"
+      ]
+    },
+    "X07": {
+      "region": "欧洲",
+      "basis": "法国 Merlin 在智利使用 iTelescope 的项目",
+      "url": "https://saf-astronomie.fr/decouverte-dun-asteroide-de-type-apollo/",
+      "labels": [
+        "iTelescope Deep Sky Chile, Rio Hurtado"
+      ]
+    },
+    "X19": {
+      "region": "俄罗斯",
+      "basis": "按 A. Sankovich 的个人项目归类，遥控阿根廷设备",
+      "url": "https://www.minorplanetcenter.net/mpec/K26/K26VI1.html",
+      "labels": [
+        "Santel Observatory, El Leoncito"
+      ]
+    },
+    "X74": {
+      "region": "巴西",
+      "basis": "巴西 Campo dos Amarais 团队，L. S. Amaral 等观测",
+      "url": "https://www.minorplanetcenter.net/mpec/K26/K26QA5.html",
+      "labels": [
+        "Observatorio Campo dos Amarais",
+        "Amaral, L. S."
+      ]
+    },
+    "Y00": {
+      "region": "巴西",
+      "basis": "巴西 SONEAR 项目",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_Y00.html",
+      "labels": [
+        "SONEAR Observatory, Oliveira",
+        "SONEAR",
+        "Pan-STARRS 1"
+      ]
+    },
+    "Y01": {
+      "region": "巴西",
+      "basis": "巴西 SONEAR 项目",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_Y01.html",
+      "labels": [
+        "SONEAR 2 Observatory, Belo Horizonte"
+      ]
+    },
+    "Y05": {
+      "region": "巴西",
+      "basis": "巴西 SONEAR 项目",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/obs.html",
+      "labels": [
+        "SONEAR Wykrota-CEAMIG, Serra da Piedade"
+      ]
+    },
+    "Y66": {
+      "region": "欧洲",
+      "basis": "按西班牙 Two-meter Twin Telescope 项目暂归类",
+      "url": "https://sbnmpc.astro.umd.edu/mpecwatch/byStation/station_Y66.html",
+      "labels": [
+        "Two-meter Twin Telescope, TTT2"
+      ]
+    },
+    "Y89": {
+      "region": "欧洲",
+      "basis": "西班牙 Valdín 的 Proxima Centauri，按本项目确定的欧洲口径归并",
+      "url": "https://www.minorplanetcenter.net/mpec/K26/K26VC7.html",
+      "labels": [
+        "Proxima Centauri Observatory, Valdin"
+      ]
+    },
+    "Z84": {
+      "region": "欧洲",
+      "basis": "ESA 近地天体协调中心项目，不归入台址国",
+      "url": "https://neo.ssa.esa.int/neocc-observing-facilities",
+      "labels": [
+        "Calar Alto-Schmidt"
+      ]
+    }
+  }
+}

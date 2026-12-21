@@ -1,0 +1,91 @@
+---
+layout: default
+title: Near-Earth Asteroid Discoveries
+description: Monthly near-Earth asteroid discovery counts by survey origin, based on Minor Planet Center data.
+nav_key: nea
+---
+<link rel="stylesheet" href="./chart.css">
+<article id="nea" lang="zh-CN">
+  <header class="sky">
+    <svg class="orbits" viewBox="0 0 620 250" aria-hidden="true" preserveAspectRatio="xMaxYMid slice">
+      <defs>
+        <linearGradient id="rock" x2="0.9" y2="0.6"><stop stop-color="#f8d8a0"/><stop offset=".34" stop-color="#bc9276"/><stop offset=".68" stop-color="#65505a"/><stop offset="1" stop-color="#262f43"/></linearGradient>
+        <linearGradient id="pit" x2=".4" y2="1"><stop stop-color="#292b39"/><stop offset="1" stop-color="#cba283"/></linearGradient>
+        <radialGradient id="light"><stop stop-color="#d8f9ff"/><stop offset=".25" stop-color="#95dfeb" stop-opacity=".6"/><stop offset="1" stop-color="#83e0ee" stop-opacity="0"/></radialGradient>
+        <pattern id="stars" width="173" height="137" patternUnits="userSpaceOnUse">
+          <path d="M12 106h.1M139 44h.1M25 25h.1M50 68h.1M118 117h.1M97 8h.1" stroke="#e4f6ff" stroke-width="1.4" stroke-linecap="round"/>
+          <path d="M17 87h.1M110 46h.1M81 76h.1M65 24h.1M32 130h.1M53 85h.1M159 8h.1M158 91h.1M123 15h.1" stroke="#aac7df" stroke-linecap="round"/>
+        </pattern>
+        <clipPath id="shape"><path d="M-67-16L-52-41 -30-50 -20-61 6-64 22-56 45-54 64-34 71-11 63 9 60 31 42 53 20 58 5 56 -12 63 -37 50 -45 37 -67 23 -73 4Z"/></clipPath>
+        <filter id="grain"><feTurbulence baseFrequency=".56" numOctaves="4" stitchTiles="stitch"/></filter>
+      </defs>
+      <rect width="620" height="250" fill="url(#stars)" opacity=".67"/>
+      <g fill="none" stroke="#8cd2e4" stroke-width=".8" transform="rotate(-21 360 138)">
+        <ellipse cx="360" cy="138" rx="316" ry="72" opacity=".64"/>
+        <ellipse cx="360" cy="138" rx="271" ry="109" opacity=".4" stroke-dasharray="3 6"/>
+        <ellipse cx="360" cy="138" rx="223" ry="144" opacity=".28"/>
+        <ellipse cx="360" cy="138" rx="161" ry="174" opacity=".15"/>
+      </g>
+      <path d="M50 38Q345 46 620 229" stroke="#f1bb86" stroke-dasharray="5 5" fill="none" opacity=".7"/>
+      <circle cx="235" cy="114" r="18" fill="url(#light)"/><circle cx="235" cy="114" r="3" fill="#adf4ff"/>
+      <g transform="translate(428 125) rotate(-27) scale(1.12 .92)" clip-path="url(#shape)">
+        <rect x="-75" y="-65" width="150" height="130" fill="url(#rock)"/>
+        <path d="M-69 -24L-32-42 -16-62 14-42 6-64 -22-71Z M-72-4L-39-19 -62 20 -76 6Z M-44 31L-17 30 -7 48Z" fill="#fff1c2" opacity=".4"/>
+        <path d="M-51 49L-23 24 -14 39 16 25 34 -6 38-34 59-41 46-17 72 1 54 58 -18 70Z M-52-41L-26-36 -34-20 -41-32Z" fill="#131d33" opacity=".35"/>
+        <g fill="url(#pit)" stroke="#ebc2a0" stroke-opacity=".38">
+          <ellipse cx="-19" cy="-10" rx="18" ry="16"/><ellipse cx="-46" cy="10" rx="7" ry="9"/>
+          <ellipse cx="17" cy="-39" rx="11" ry="8"/><ellipse cx="-17" cy="-45" rx="5" ry="4"/>
+          <ellipse cx="4" cy="17" rx="6" ry="5"/><ellipse cx="-30" cy="21" rx="3" ry="4"/>
+          <ellipse cx="16" cy="-16" rx="4" ry="3"/>
+        </g>
+        <rect x="-75" y="-65" width="150" height="130" filter="url(#grain)" opacity=".42" style="mix-blend-mode:overlay"/>
+      </g>
+    </svg>
+    <div class="sky-copy">
+      <div class="sky-kicker">NEAR-EARTH ASTEROIDS</div>
+      <h1 data-en="Asteroid discoveries">近地小行星发现统计</h1>
+      <p id="headline" aria-live="polite">正在读取 MPC 目录…</p>
+      <div class="metrics"><strong id="total">—</strong><span id="unit">颗</span><span id="interval"></span></div>
+    </div>
+    <button id="language" type="button">English</button>
+  </header>
+  <section class="chart-card" aria-labelledby="chart-title">
+    <div class="toolbar">
+      <div class="dates">
+        <button id="back" aria-label="上个月" type="button">‹</button>
+        <select id="yr" aria-label="年份"></select><select id="mo" aria-label="月份"></select>
+        <button id="next" aria-label="下个月" type="button">›</button>
+        <button id="latest" type="button" data-en="Latest">最新</button>
+      </div>
+      <div class="radios">
+        <button id="all" aria-pressed="true" data-en="All time">历年累计</button>
+        <button id="yearly" aria-pressed="false" data-en="Year to date">当年累计</button>
+      </div>
+    </div>
+    <p id="notice" hidden></p>
+    <div class="section-line">
+      <div><h2 id="chart-title" data-en="Discoveries by survey origin">按巡天项目主导国或地区排名</h2>
+        <p id="hint"></p></div>
+      <div class="actions">
+        <select id="scale" aria-label="条形图刻度"><option value="log" data-en="Log scale">对数刻度</option><option value="linear" data-en="Linear scale">线性刻度</option></select>
+        <button id="save" type="button" data-en="↓ Chart">↓ 图片</button>
+        <button id="csv" type="button">↓ CSV</button>
+      </div>
+    </div>
+    <div id="plot"></div>
+    <div id="misc"></div>
+    <noscript>请启用 JavaScript 以查看图表。 Please enable JavaScript to view the chart.</noscript>
+  </section>
+  <details class="notes"><summary data-en="Sources and counting method">数据来源与统计口径</summary>
+    <div id="method"></div>
+    <div class="sources">
+      <a href="https://www.minorplanetcenter.net/iau/lists/Atens.html">MPC Aten</a>
+      <a href="https://www.minorplanetcenter.net/iau/lists/Apollos.html">MPC Apollo</a>
+      <a href="https://www.minorplanetcenter.net/iau/lists/Amors.html">MPC Amor</a>
+      <a href="https://github.com/rbliu/rbliu.github.io/blob/master/_nea/rules.json" data-en="Attribution rules">项目归属表</a>
+      <a href="https://github.com/rbliu/rbliu.github.io/commits/master/nea/data.json" data-en="Revisions">历史版本</a>
+    </div>
+  </details>
+  <footer id="credit"></footer>
+</article>
+<script src="./chart.js" defer></script>
