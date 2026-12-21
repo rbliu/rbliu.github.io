@@ -4,6 +4,7 @@
   const tr = (zh, en) => english ? en : zh;
   const names = {'美国':'United States','欧洲':'Europe','中国':'China','日本':'Japan','俄罗斯':'Russia',
     '巴西':'Brazil','澳大利亚':'Australia','南非':'South Africa','智利':'Chile','阿根廷':'Argentina',
+    "亚美尼亚": "Armenia", "格鲁吉亚": "Georgia", "蒙古国": "Mongolia", "摩洛哥": "Morocco", "纳米比亚": "Namibia", "阿尔及利亚": "Algeria", "阿塞拜疆": "Azerbaijan", "玻利维亚": "Bolivia", "哥伦比亚": "Colombia", "古巴": "Cuba", "厄瓜多尔": "Ecuador", "埃及": "Egypt", "印度": "India", "印度尼西亚": "Indonesia", "以色列": "Israel", "哈萨克斯坦": "Kazakhstan", "马达加斯加": "Madagascar", "马来西亚": "Malaysia", "墨西哥": "Mexico", "新西兰": "New Zealand", "阿曼": "Oman", "巴基斯坦": "Pakistan", "秘鲁": "Peru", "沙特阿拉伯": "Saudi Arabia", "塔吉克斯坦": "Tajikistan", "泰国": "Thailand", "土耳其": "Turkey", "阿联酋": "United Arab Emirates", "乌拉圭": "Uruguay", "乌兹别克斯坦": "Uzbekistan", "委内瑞拉": "Venezuela",
     '韩国':'South Korea','加拿大':'Canada','国际合作':'International','待核实':'Unassigned'};
   const label = k => tr(k, names[k] || k);
   const extras = ['国际合作','待核实'];
@@ -127,7 +128,7 @@
     const notes=$('method');notes.replaceChildren();
     for (const [zh,en] of [
       ['逐颗按 MPC 发现日期统计，历年累计从 1898 年 8 月起，当年累计从所选年份 1 月起，均截至所选月末。Aten 表包括 Atira，不含近地彗星。','Counts use MPC discovery dates through the selected month, starting in August 1898 or January of the selected year. The Aten list includes Atiras. Near-Earth comets are excluded.'],
-      ['按巡天项目或发现团队归属，同一颗只计一次。欧洲整体计列，含英国、欧洲航天局和西班牙 Y89。俄罗斯单列。部分早期记录按台站暂归，无法归入单一国家的合作项目及待核实记录单列。','Each asteroid is assigned once, by survey or discovery team. Europe includes the UK, ESA and station Y89. Russia is separate. Some historical assignments use the observatory as a proxy. Joint and unresolved records appear separately.'],
+      ['按巡天项目或发现团队归属，同一颗只计一次。欧洲整体计列，含英国、欧洲航天局和西班牙 Y89。俄罗斯单列。无法核实项目主导国时，按发现台站所在地统计。例如 2025 WF 计入智利。已确认的国际合作项目单列，主导国和台址均不明时列为待核实。','Each asteroid is assigned once, by survey or discovery team. Europe includes the UK, ESA and station Y89. Russia is separate. When the survey origin cannot be verified, we use the discovery site (e.g. Chile for 2025 WF). Confirmed joint projects and records without either attribution are listed separately.'],
       ['每月 1 日用最新目录重算。历史数字会因新确认、轨道更新或发现权修订而变化，月末附近的发现可能延后收录。占比以全球总数为分母。此排名由本站整理。','Updated on the first of each month from the latest catalog. Confirmations, orbital changes and revised credits can alter past totals. Discoveries may appear with a delay. Shares use the global total. Rankings are compiled by this site.']
     ]) el(notes,'p','',tr(zh,en));
     $('credit').textContent='Minor Planet Center  /  '+tr('目录更新 ','Catalog ')+data.sources['Atens.html']+'  /  '+tr('归属规则 ','Rules ')+'v'+data.rules;

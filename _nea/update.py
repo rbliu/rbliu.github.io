@@ -66,9 +66,11 @@ def attribute(row, rules):
     if label in rules["projects"]:
         return rules["projects"][label], "project"
     station = rules["stations"].get(st)
-    if station and label in station["labels"]:
+    if station and label in station["labels"] and station["region"] != "待核实" and station.get("via") != "site":
         return station["region"], "station"
-    # A known telescope can host a new project. Never silently assign new labels.
+    # Location is the fallback only after all project and object matches.
+    if st in rules["site_regions"]:
+        return rules["site_regions"][st], "site"
     return "待核实", "unmapped"
 
 

@@ -10,7 +10,7 @@
 
 每颗天体只计一次。按临时编号检查重复。跨表冲突时终止并重新下载整组。按 [rules.json](rules.json) 依次使用特定天体和台站的例外、明确项目名称、已登记的台站与原始署名组合。台站代码保留前导零。原始台站字段有时与最终发现权不同，例如 2018 RW7 原表列 G96，但 [MPC 正式发现记录](https://www.minorplanetcenter.net/iau/lists/NumberedMPs565001.html) 为盱眙 PMO。已编号天体可查 [MPC 发现权说明](https://docs.minorplanetcenter.net/mpc-ops-docs/astrometry/discoveries-and-credit/)；未编号归属可能修订。
 
-按项目主导国合计，欧洲整体包含英国、ESA 及西班牙 Y89，俄罗斯单列。MAPS 归欧洲，ATLAS 的智利、南非和夏威夷设备归美国，Teide 分站归欧洲。E12 按 Catalina 南天项目归美国。MOSS 和 IRAS 归国际合作。部分历史个人项目按台站或研究团队暂归。无匹配规则归待核实，不参加排名，保留在全球总数中。此归类是研究口径，不代表 MPC 发布的国家排名。新增或修订规则须更新版本、列明依据、核对历史变化。新标签先检查 pending，未经核实不得自动按台址推定项目国家。
+按项目主导国合计，欧洲整体包含英国、ESA 及西班牙 Y89，俄罗斯单列。MAPS 归欧洲，ATLAS 的智利、南非和夏威夷设备归美国，Teide 分站归欧洲。E12 按 Catalina 南天项目归美国。MOSS 和 IRAS 归国际合作。自 v1.1.0 起，无法核实项目主导国时，按发现台站所在地归类。W76 的 2025 WF 归智利。CFHT（T14）按观测团队归美国。台址采用 [MPEC Watch](https://sbnmpc.astro.umd.edu/mpecwatch/obs.html) 的固定台站表，291 和 691 由 [Spacewatch](https://spacewatch.lpl.arizona.edu/telescopes) 补齐。只有主导国和台址均不可核实时才列待核实。此归类是研究口径，不代表 MPC 发布的国家排名。新增或修订规则须更新版本、列明依据、核对历史变化。新署名依次匹配已知项目与 site_regions，保留 SQLite 的 via=site 以供复查。
 
 ## 如何复算
 

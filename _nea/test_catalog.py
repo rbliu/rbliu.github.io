@@ -20,7 +20,13 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(origin("G96","PMO NEO Survey Program"), "中国")
         self.assertEqual(origin("K95","WISE","2015 UM67"), "俄罗斯")
         self.assertEqual(origin("J43","Morocco Oukaimeden Sky Survey"), "国际合作")
-        self.assertEqual(origin("F51","New team"), "待核实")
+        self.assertEqual(origin("F51","New team"), "美国")
+        self.assertEqual(origin("W76","CHILESCOPE Observatory, Rio Hurtado","2025 WF"), "智利")
+        self.assertEqual(origin("W76","Pan-STARRS 1"), "美国")
+        self.assertEqual(origin("W68","ATLAS Chile, Rio Hurtado"), "美国")
+        self.assertEqual(origin("W68","Unknown survey"), "智利")
+        self.assertEqual(origin("247","Roving Observer"), "待核实")
+        self.assertEqual(origin("T14","Canada-France-Hawaii Telescope, Maunakea"), "美国")
         self.assertEqual(origin("???","Unlisted"), "待核实")
 
     def test_rollup(self):
