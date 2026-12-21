@@ -1,0 +1,10 @@
+{% for group in site.data.papers %}
+  <section class="paper-group" id="{{ group.key }}">
+    <h3>{{ group.title }} <span class="count">{{ group.items | size }}</span></h3>
+    <ul class="paper-list">
+      {% for paper in group.items %}
+        {% include citation.html %}
+      {% endfor %}
+    </ul>
+  </section>
+{% endfor %}

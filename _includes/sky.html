@@ -1,0 +1,28 @@
+<svg class="sky-art" viewBox="0 0 700 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+    <pattern id="stars" width="191" height="137" patternUnits="userSpaceOnUse">
+      <path d="M12 106h.1M139 44h.1M25 25h.1M50 68h.1M127 128h.1M97 8h.1" stroke="#edfcff" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M17 87h.1M110 46h.1M81 76h.1M65 24h.1M32 130h.1M53 85h.1M159 8h.1M158 91h.1M123 15h.1M182 63h.1M100 119h.1" stroke="#b0c8de" stroke-linecap="round"/>
+    </pattern>
+    <radialGradient id="glint"><stop stop-color="#fff"/><stop offset=".12" stop-color="#bdfffb" stop-opacity=".68"/><stop offset="1" stop-color="#7ed6ff" stop-opacity="0"/></radialGradient>
+    <g id="beacon"><circle r="28" fill="url(#glint)"/><path fill="#fff" d="M0-17 1.3-1.3 13 0 1.3 1.3 0 17-1.3 1.3-13 0-1.3-1.3Z"/><circle r="2.6" fill="#fff"/></g>
+  </defs>
+  <path fill="url(#stars)" d="M0 0h700v300H0z"/>
+  <g fill="none" transform="rotate(-22 461 150)" stroke="#92d5d9" stroke-opacity=".38">
+    <ellipse cx="461" cy="150" rx="353" ry="99"/>
+    <ellipse cx="461" cy="150" rx="403" ry="148" stroke-dasharray="3 6"/>
+    <ellipse cx="461" cy="150" rx="455" ry="183" stroke-opacity=".2"/>
+    <circle cx="209" cy="219" r="4.3" fill="#edba7b" stroke="none"/>
+  </g>
+  <use href="#beacon" x="293" y="79"/><use href="#beacon" transform="translate(628 224) scale(.68)"/>
+  {% unless page.nav_key == 'about' %}
+    <g transform="translate(479 147) rotate(-22)" fill="none">
+      <circle r="99" stroke="#96e7e6" opacity=".3"/>
+      <circle r="88" stroke="#d1faff" opacity=".5" stroke-dasharray="1 7"/>
+      <path d="M0-121V-76M0 76V121M-121 0H-76M76 0H121" stroke="#a6f0eb" opacity=".6"/>
+      <ellipse rx="128" ry="34" stroke="#b2f4ff" opacity=".52"/>
+      <circle r="68" fill="url(#glint)"/><use href="#beacon" transform="scale(2.1) rotate(22)"/>
+      <circle cx="90" cy="-24" r="4.5" fill="#ffc47e"/>
+    </g>
+  {% endunless %}
+</svg>

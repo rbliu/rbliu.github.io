@@ -1,0 +1,58 @@
+---
+layout: default
+title: About
+description: Binyang Liu, Senior Engineer at Purple Mountain Observatory. Wide-field survey pipelines, gravitational lensing and time-domain astronomy.
+nav_key: about
+permalink: /
+---
+<header class="banner portrait-banner">
+  {% include sky.html %}
+  <div class="intro">
+    <p class="kicker">Senior Engineer</p>
+    <h1>{{ site.author.name }} <span lang="zh-CN">{{ site.author.name_zh }}</span></h1>
+    <p class="affiliation">Purple Mountain Observatory, Chinese Academy of Sciences</p>
+  </div>
+  <div class="portrait"><img src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="Binyang Liu in front of a telescope" width="1387" height="1605"></div>
+  <div class="contacts">
+    <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>{{ site.author.location }}</span>
+    <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>byliu [at] pmo.ac.cn</span>
+  </div>
+  {% include profiles.html %}
+</header>
+
+<section class="panel interests">
+  <div class="section-head">
+    <h2>Research interests</h2>
+    <a class="more" href="{{ '/research/' | relative_url }}">Explore research</a>
+  </div>
+  <p class="lead">I build software to calibrate and combine images from the 2.5 m Wide Field Survey Telescope (WFST). I study how galaxy clusters bend light and search for objects that move or change in brightness.</p>
+  <div class="topics">
+    <a href="{{ '/research/#imaging' | relative_url }}">
+      <img src="{{ '/assets/images/imaging.svg' | relative_url }}" alt="">
+      <h3>Survey pipelines</h3>
+      <p>Calibrating and combining wide-field images to measure faint sources.</p>
+    </a>
+    <a href="{{ '/research/#lensing' | relative_url }}">
+      <img src="{{ '/assets/images/lensing.svg' | relative_url }}" alt="">
+      <h3>Gravitational lensing</h3>
+      <p>Mapping the mass in galaxy clusters from the shapes of background galaxies.</p>
+    </a>
+    <a href="{{ '/research/#time-domain' | relative_url }}">
+      <img src="{{ '/assets/images/transients.svg' | relative_url }}" alt="">
+      <h3>Transients and asteroids</h3>
+      <p>Following stellar explosions and searching for asteroids in repeated observations.</p>
+    </a>
+  </div>
+</section>
+
+<section class="panel highlights">
+  <div class="section-head">
+    <h2>Recent publications</h2>
+    <a class="more" href="{{ '/publications/' | relative_url }}">All publications</a>
+  </div>
+  <ul class="paper-list">
+    {% for paper in site.data.papers.first.items limit:3 %}
+      {% include citation.html %}
+    {% endfor %}
+  </ul>
+</section>

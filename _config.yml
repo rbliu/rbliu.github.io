@@ -10,10 +10,12 @@ author:
   name: Binyang Liu
   name_zh: 刘滨阳
   github: rbliu
-  title: Engineer at Purple Mountain Observatory, CAS
+  title: Senior Engineer at Purple Mountain Observatory, CAS
   location: Nanjing, China
   email: byliu@pmo.ac.cn
   scholar: https://scholar.google.com/citations?user=WcBNVcEAAAAJ
+  orcid: "0000-0002-0561-7937"
+  arxiv: https://arxiv.org/search/?query=Liu%2C+Binyang&searchtype=author
 
 navigation:
   - title: About
@@ -22,6 +24,9 @@ navigation:
   - title: Research
     url: /research/
     key: research
+  - title: Publications
+    url: /publications/
+    key: publications
   - title: NEA
     url: /nea/
     key: nea

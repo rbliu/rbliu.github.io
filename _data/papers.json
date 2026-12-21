@@ -1,0 +1,232 @@
+[
+  {
+    "key": "astronomy",
+    "title": "Astronomy journals",
+    "items": [
+      {
+        "year": "2026",
+        "authors": "M. Wu et al.",
+        "title": "Two Faint Tidal Disruption Events Discovered in a Pilot Search with the Wide Field Survey Telescope",
+        "venue": "ApJ 1013, 190",
+        "doi": "10.3847/1538-4357/aec5c9",
+        "arxiv": "2611.23988"
+      },
+      {
+        "year": "2026",
+        "authors": "Binyang Liu, W. Luo, M. Kilbinger et al.",
+        "title": "CFHT MegaCam Two Deep Fields Imaging Survey. I. Overview",
+        "venue": "ApJS 287, 56",
+        "doi": "10.3847/1538-4365/aeb373",
+        "arxiv": "2602.08312"
+      },
+      {
+        "year": "2026",
+        "authors": "Y. Li, L. Fu, W. Luo, Binyang Liu et al.",
+        "title": "CFHT MegaCam Two Deep Fields Imaging Survey. II. Decoding the Lensing Profile of a “Rotating” Cluster with Deep CFHT Imaging",
+        "venue": "ApJS 287, 57",
+        "doi": "10.3847/1538-4365/aebb1c",
+        "arxiv": "2602.08360"
+      },
+      {
+        "year": "2026",
+        "authors": "Z. Liu et al.",
+        "title": "WFST Follow-up of S251112cm: Searching for an Optical Counterpart to a Subsolar-mass Compact-binary Merger Candidate",
+        "venue": "ApJL 1011, L50",
+        "doi": "10.3847/2041-8213/aeb6bf",
+        "arxiv": "2609.18523"
+      },
+      {
+        "year": "2026",
+        "authors": "Y. Zhu et al.",
+        "title": "Astrometric calibration for mosaic CCDs: A full field of view joint solution approach",
+        "venue": "A&A 715, A88",
+        "doi": "10.1051/0004-6361/202659946"
+      },
+      {
+        "year": "2026",
+        "authors": "J. Lu et al.",
+        "title": "Search for L4 Earth Trojan asteroids with the 2.5-meter Wide Field Survey Telescope",
+        "venue": "A&A 712, A85",
+        "doi": "10.1051/0004-6361/202660889",
+        "arxiv": "2606.31751"
+      },
+      {
+        "year": "2026",
+        "authors": "C. Yang et al.",
+        "title": "WFST Astrometric Calibration. I. Modeling Global Geometric Distortion with Zernike Polynomials",
+        "venue": "AJ 171, 238",
+        "doi": "10.3847/1538-3881/ae4b36",
+        "arxiv": "2602.22569"
+      },
+      {
+        "year": "2026",
+        "authors": "H. Zhou et al.",
+        "title": "EP241217a: A Likely Type II GRB with an Achromatic Bump at z = 4.59",
+        "venue": "ApJ 998, 163",
+        "doi": "10.3847/1538-4357/ae29b5",
+        "arxiv": "2512.07233"
+      },
+      {
+        "year": "2025",
+        "authors": "C. Yang et al.",
+        "title": "A Glimpse of Satellite Galaxies in the Milky Way with the 2.5 m Wide Field Survey Telescope (WFST): Boötes III and Draco",
+        "venue": "ApJ 988, 199",
+        "doi": "10.3847/1538-4357/ade78e",
+        "arxiv": "2506.20997"
+      },
+      {
+        "year": "2025",
+        "authors": "M. Qiao et al.",
+        "title": "Balmer Decrement and IRX Break in Tracing Dust Attenuation at Scales of Individual Star-forming Regions in NGC 628",
+        "venue": "Research in Astronomy and Astrophysics 25, 085012",
+        "doi": "10.1088/1674-4527/addf03",
+        "arxiv": "2506.21026"
+      },
+      {
+        "year": "2025",
+        "authors": "S. Huang et al.",
+        "title": "The Search for Tidal Structures around Nearby Large Galaxies",
+        "venue": "Acta Astronomica Sinica 66 (3), 26",
+        "doi": "10.15940/j.cnki.0001-5245.2025.03.004"
+      },
+      {
+        "year": "2024",
+        "authors": "S. Fu et al.",
+        "title": "LoVoCCS. II. Weak Lensing Mass Distributions, Red-sequence Galaxy Distributions, and Their Alignment with the Brightest Cluster Galaxy in 58 Nearby X-Ray-luminous Galaxy Clusters",
+        "venue": "ApJ 974, 69",
+        "doi": "10.3847/1538-4357/ad67c6",
+        "arxiv": "2402.10337"
+      },
+      {
+        "year": "2024",
+        "authors": "Binyang Liu, I. Dell’Antonio, N. Chotard & D. Clowe",
+        "title": "Measurement and calibration of non-linear shear terms in galaxy cluster fields",
+        "venue": "Frontiers in Astronomy and Space Sciences 11, 1411810",
+        "doi": "10.3389/fspas.2024.1411810"
+      },
+      {
+        "year": "2024",
+        "authors": "Y. Hong, C. Yang, M. Zhang, Y. Chen & Binyang Liu (corresponding author)",
+        "title": "Optimizing image processing for modern wide field surveys: enhanced data management based on the LSST science pipelines",
+        "venue": "Frontiers in Astronomy and Space Sciences 11, 1402793",
+        "doi": "10.3389/fspas.2024.1402793"
+      },
+      {
+        "year": "2022",
+        "authors": "S. Fu et al.",
+        "title": "LoVoCCS. I. Survey Introduction, Data Processing Pipeline, and Early Science Results",
+        "venue": "ApJ 933, 84",
+        "doi": "10.3847/1538-4357/ac68e8"
+      },
+      {
+        "year": "2021",
+        "authors": "M. Aguena et al.",
+        "title": "CLMM: a LSST-DESC cluster weak lensing mass modeling library for cosmology",
+        "venue": "MNRAS 508, 6092–6110",
+        "doi": "10.1093/mnras/stab2764"
+      }
+    ]
+  },
+  {
+    "key": "preprints",
+    "title": "Preprints",
+    "items": [
+      {
+        "year": "2026",
+        "authors": "S. Huang et al.",
+        "title": "A Repeated X-ray Flare in the Tidal Disruption Event AT 2022dyt",
+        "venue": "Preprint",
+        "arxiv": "2612.28577"
+      },
+      {
+        "year": "2026",
+        "authors": "Z. Liu et al.",
+        "title": "SN 2025wiu: A Slowly Evolving Type Ib Supernova with an Extraordinary Post-maximum Bump",
+        "venue": "Preprint",
+        "arxiv": "2611.24204"
+      },
+      {
+        "year": "2026",
+        "authors": "Z. Xu et al.",
+        "title": "WFST0533buha (Bi’an): A Fast Blue Ultraluminous Transient Candidate with Unusual Blue/NUV Colors",
+        "venue": "Preprint",
+        "arxiv": "2611.24203"
+      },
+      {
+        "year": "2026",
+        "authors": "A. M. Englert et al.",
+        "title": "LoVoCCS. III. Third Generation Pipeline & The Hercules Supercluster",
+        "venue": "Preprint",
+        "arxiv": "2607.16417"
+      },
+      {
+        "year": "2025",
+        "authors": "M. Cai et al.",
+        "title": "The 2.5-meter Wide Field Survey Telescope Real-time Data Processing Pipeline I: From raw data to alert distribution",
+        "venue": "Preprint, revised January 2026",
+        "arxiv": "2501.15018v2"
+      }
+    ]
+  },
+  {
+    "key": "other",
+    "title": "Circular and dissertation",
+    "items": [
+      {
+        "year": "2025",
+        "authors": "Y.-L. Hua, B. Li, B.-Y. Liu et al.",
+        "title": "GRB250917B: WFST optical observations",
+        "venue": "GCN Circular 41854",
+        "url": "https://gcn.nasa.gov/circulars/41854"
+      },
+      {
+        "year": "2020",
+        "authors": "Binyang Liu",
+        "title": "Weak and Not So Weak Lensing: Shear Calibration and Dark Matter Structure in Galaxy Clusters",
+        "venue": "Ph.D. dissertation, Brown University",
+        "doi": "10.26300/mkm3-0567"
+      }
+    ]
+  },
+  {
+    "key": "modeling",
+    "title": "Earlier work in mathematical modeling",
+    "items": [
+      {
+        "year": "2012",
+        "authors": "W. Liu & Binyang Liu",
+        "title": "A Mathematical Model of Fuzzy Multiple Objective Programming and Applications",
+        "venue": "Information Technology Journal 11, 339–343",
+        "doi": "10.3923/itj.2012.339.343"
+      },
+      {
+        "year": "2011",
+        "authors": "Binyang Liu & W. Liu",
+        "title": "Evaluation of traffic control methods at traffic circles",
+        "venue": "IEEE Chinese Control and Decision Conference, 3371–3377",
+        "doi": "10.1109/CCDC.2011.5968698"
+      },
+      {
+        "year": "2011",
+        "authors": "Binyang Liu & W. Liu",
+        "title": "Simulation and Control about Arrival and Aerobraking on Neptune",
+        "venue": "Advanced Materials Research 328–330, 2040–2043",
+        "doi": "10.4028/www.scientific.net/AMR.328-330.2040"
+      },
+      {
+        "year": "2011",
+        "authors": "W. Liu & Binyang Liu",
+        "title": "Communication network in mountainous areas based on Fuzzy Synthetic Evaluation model",
+        "venue": "IEEE IC-BNMT, 140–143",
+        "doi": "10.1109/ICBNMT.2011.6155912"
+      },
+      {
+        "year": "2011",
+        "authors": "W. Liu & Binyang Liu",
+        "title": "Mathematical model about stochastic covering of local communication network and applications",
+        "venue": "IEEE IC-BNMT, 144–147",
+        "doi": "10.1109/ICBNMT.2011.6155913"
+      }
+    ]
+  }
+]

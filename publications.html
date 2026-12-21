@@ -1,0 +1,46 @@
+---
+layout: default
+title: Publications
+description: Publications, preprints, and dissertation by Binyang Liu, with links to journal articles, arXiv and NASA GCN.
+nav_key: publications
+permalink: /publications/
+---
+<header class="banner">
+  {% include sky.html %}
+  <p class="kicker">Binyang Liu</p>
+  <h1>Publications</h1>
+  {% include profiles.html %}
+</header>
+
+<section class="panel bibliography">
+  <h2 class="visually-hidden">Bibliography</h2>
+  <div class="pub-search" hidden>
+    <label for="paper-search">Find a publication</label>
+    <input type="search" id="paper-search" placeholder="Title, year, author or journal" autocomplete="off">
+    <span role="status" id="matches"></span>
+  </div>
+  {% include bibliography.html %}
+</section>
+<script>
+  const search = document.getElementById('paper-search');
+  const groups = document.querySelectorAll('.paper-group');
+  function filterPapers() {
+    const words = search.value.trim().toLowerCase().split(/\s+/);
+    let total = 0;
+    for (const group of groups) {
+      let count = 0;
+      for (const item of group.querySelectorAll('.paper')) {
+        const text = item.textContent.toLowerCase();
+        item.hidden = !words.every(word => text.includes(word));
+        if (!item.hidden) count++;
+      }
+      group.hidden = !count;
+      group.querySelector('.count').textContent = count;
+      total += count;
+    }
+    document.getElementById('matches').textContent = total ? total + (total === 1 ? ' result' : ' results') : 'No matches';
+  }
+  search.parentElement.hidden = false;
+  search.addEventListener('input', filterPapers);
+  filterPapers();
+</script>

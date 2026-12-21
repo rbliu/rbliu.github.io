@@ -1,0 +1,58 @@
+---
+layout: default
+title: Research
+description: Binyang Liu’s work on wide-field imaging, galaxy cluster mass maps, transient follow-up and asteroid surveys.
+nav_key: research
+permalink: /research/
+---
+<header class="banner">
+  {% include sky.html %}
+  <p class="kicker">Observational astronomy</p>
+  <h1>Research</h1>
+  <p class="subtitle">I develop tools for wide-field imaging and use them to study galaxy clusters, transient events and moving objects.</p>
+</header>
+
+<article class="panel research-story" id="imaging">
+  <div>
+    <img src="{{ '/assets/images/imaging.svg' | relative_url }}" alt="">
+    <p class="caption">WFST · CFHT MegaCam · DECam</p>
+  </div>
+  <div>
+    <h2>Survey pipelines</h2>
+    <p>A star can land on a different detector each time a telescope revisits a field. To combine those exposures, we need a common scale for positions and brightness across the entire camera.</p>
+    <p>I designed and maintain the image processing and coaddition pipeline for the 2.5 m Wide Field Survey Telescope (WFST). My work includes building reference catalogs, calibrating individual exposures and combining images to reveal faint sources. Our team has tested how well <a href="https://doi.org/10.3847/1538-3881/ae4b36">Zernike polynomials describe optical distortion</a> and developed a <a href="https://doi.org/10.1051/0004-6361/202659946">joint astrometric solution</a> across a mosaic of detectors.</p>
+    <p>For the <a href="https://doi.org/10.3847/1538-4365/aeb373">CFHT MegaCam Two Deep Fields Imaging Survey</a>, I adapted the Rubin Observatory Science Pipelines to produce deep images and multiband catalogs. The two fields reach about 26th magnitude in the <em>r</em> band. One contains a repeating fast radio burst. The other contains a galaxy cluster whose apparent rotation raised a question about its mass distribution.</p>
+  </div>
+</article>
+
+<article class="panel research-story" id="lensing">
+  <div>
+    <img src="{{ '/assets/images/lensing.svg' | relative_url }}" alt="">
+    <p class="caption">2DFIS · LoVoCCS · LSST DESC</p>
+  </div>
+  <div>
+    <h2>Gravitational lensing</h2>
+    <p>The gravity of a galaxy cluster distorts the images of galaxies behind it. Measuring this small, coherent change in shape, called shear, lets us map the cluster’s mass, including its dark matter.</p>
+    <p>Near a cluster core the distortion can be large enough that a linear calibration breaks down. In <a href="https://doi.org/10.3389/fspas.2024.1411810">simulations built from Hubble galaxy images</a>, I found that adding a quadratic term calibrated the response up to a reduced shear of about 0.4 under the conditions we tested.</p>
+    <p>We compared mass maps with the distribution of galaxies in <a href="https://doi.org/10.3847/1538-4357/ad67c6">58 nearby X-ray luminous clusters</a> in the Local Volume Complete Cluster Survey (LoVoCCS). In a separate <a href="https://doi.org/10.3847/1538-4365/aebb1c">study of RXCJ0110.0+1358</a>, two concentrations of galaxies appeared in the optical images. Only the southeastern one showed a significant lensing peak, in the same region as the X-ray emitting gas.</p>
+  </div>
+</article>
+
+<article class="panel research-story" id="time-domain">
+  <div>
+    <img src="{{ '/assets/images/transients.svg' | relative_url }}" alt="">
+    <p class="caption">WFST · Time-domain astronomy</p>
+  </div>
+  <div>
+    <h2>Transients and asteroids</h2>
+    <p>Successive images of the same field can reveal both a new point of light and a faint source moving among the stars. I work with WFST teams that use these observations to study short-lived events and search for Solar System objects.</p>
+    <p>Our <a href="https://doi.org/10.3847/1538-4357/aec5c9">pilot survey for tidal disruption events</a> found two faint flares from stars torn apart by black holes. Early measurements in the ultraviolet-sensitive <em>u</em> band helped distinguish these flares from supernovae. We also <a href="https://doi.org/10.3847/2041-8213/aeb6bf">searched for an optical counterpart</a> to the gravitational-wave candidate S251112cm.</p>
+    <p>We surveyed about 237 square degrees near Earth’s leading Lagrange point, L4, in a <a href="https://doi.org/10.1051/0004-6361/202660889">search for Earth Trojan asteroids</a>. We found no new Trojans, which placed limits on the population that could occupy stable orbits there.</p>
+    <a class="more" href="{{ '/nea/' | relative_url }}">Explore near-Earth asteroid discoveries</a>
+  </div>
+</article>
+
+<div class="panel further">
+  <a class="more" href="{{ '/publications/' | relative_url }}">Browse publications</a>
+  <a class="more" href="{{ '/cv/#projects' | relative_url }}">View research projects</a>
+</div>

@@ -1,0 +1,12 @@
+<li class="paper">
+  <span class="year">{{ paper.year }}</span>
+  <div>
+    <a class="paper-title" href="{% if paper.doi %}https://doi.org/{{ paper.doi }}{% elsif paper.url %}{{ paper.url }}{% else %}https://arxiv.org/abs/{{ paper.arxiv }}{% endif %}">{{ paper.title | escape }}</a>
+    <p>{{ paper.authors | escape | replace: 'Binyang Liu', '<strong>Binyang Liu</strong>' }} · <em>{{ paper.venue | escape }}</em></p>
+    <div class="references">
+      {% if paper.doi %}<a href="https://doi.org/{{ paper.doi }}">DOI</a>{% endif %}
+      {% if paper.arxiv %}<a href="https://arxiv.org/abs/{{ paper.arxiv }}">arXiv:{{ paper.arxiv }}</a>{% endif %}
+      {% if paper.url %}<a href="{{ paper.url }}">NASA GCN</a>{% endif %}
+    </div>
+  </div>
+</li>
