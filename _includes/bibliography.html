@@ -1,7 +1,7 @@
 {% for group in site.data.papers %}
   <section class="paper-group" id="{{ group.key }}">
     {% assign collapsible = false %}
-    {% if page.nav_key == 'publications' and group.key == 'modeling' %}
+    {% if group.key == 'modeling' %}
       {% assign collapsible = true %}
     {% endif %}
     {% if collapsible %}<details><summary>{% endif %}
