@@ -1,0 +1,67 @@
+name: Monthly publications
+on:
+  schedule:
+    # 09:17 Asia/Shanghai, before the independent NEA refresh.
+    - cron: '17 1 1 * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Check metadata and proposed changes without publishing
+        type: boolean
+        default: false
+
+concurrency:
+  group: monthly-publications
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test bibliography checks and matching rules
+        run: python3 -m unittest discover -s _publications
+      - name: Look up and reconcile publication records
+        env:
+          ADS_API_TOKEN: ${{ secrets.ADS_API_TOKEN }}
+        run: python3 _publications/update.py --write
+      - name: Check identifiers, protected entries and preview the diff
+        run: |
+          python3 _publications/check_papers.py
+          git diff --check -- _data/papers.json
+          git diff -- _data/papers.json
+      - name: Publish only bibliography changes
+        id: publish
+        if: ${{ !inputs.dry_run }}
+        run: |
+          if ! git diff --quiet -- _data/papers.json; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -- _data/papers.json
+            git commit -m "Update publications from verified scholarly metadata"
+            git push origin HEAD:master
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+            echo "Published $(git rev-parse --short HEAD)" >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Request a GitHub Pages rebuild for the branch source
+        if: ${{ !inputs.dry_run && (steps.publish.outputs.changed == 'true' || github.event_name == 'workflow_dispatch') }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - name: Compare all three live pages with the catalog
+        if: ${{ !inputs.dry_run }}
+        run: |
+          for attempt in {1..15}; do
+            if python3 _publications/check_papers.py --live; then
+              echo "Verified About, Publications and CV on GitHub Pages." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 20
+          done
+          exit 1
