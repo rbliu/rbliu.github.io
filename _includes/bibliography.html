@@ -1,10 +1,17 @@
 {% for group in site.data.papers %}
   <section class="paper-group" id="{{ group.key }}">
+    {% assign collapsible = false %}
+    {% if page.nav_key == 'publications' and group.key == 'modeling' %}
+      {% assign collapsible = true %}
+    {% endif %}
+    {% if collapsible %}<details><summary>{% endif %}
     <h3>{{ group.title }} <span class="count">{{ group.items | size }}</span></h3>
+    {% if collapsible %}</summary>{% endif %}
     <ul class="paper-list">
       {% for paper in group.items %}
         {% include citation.html %}
       {% endfor %}
     </ul>
+    {% if collapsible %}</details>{% endif %}
   </section>
 {% endfor %}

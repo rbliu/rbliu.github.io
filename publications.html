@@ -24,8 +24,11 @@ permalink: /publications/
 <script>
   const search = document.getElementById('paper-search');
   const groups = document.querySelectorAll('.paper-group');
+  const earlierWork = document.querySelector('#modeling details');
+  let openBeforeSearch;
   function filterPapers() {
-    const words = search.value.trim().toLowerCase().split(/\s+/);
+    const query = search.value.trim().toLowerCase();
+    const words = query.split(/\s+/);
     let total = 0;
     for (const group of groups) {
       let count = 0;
@@ -37,6 +40,15 @@ permalink: /publications/
       group.hidden = !count;
       group.querySelector('.count').textContent = count;
       total += count;
+    }
+    if (earlierWork) {
+      if (query) {
+        openBeforeSearch ??= earlierWork.open;
+        earlierWork.open = true;
+      } else if (openBeforeSearch !== undefined) {
+        earlierWork.open = openBeforeSearch;
+        openBeforeSearch = undefined;
+      }
     }
     document.getElementById('matches').textContent = total ? total + (total === 1 ? ' result' : ' results') : 'No matches';
   }

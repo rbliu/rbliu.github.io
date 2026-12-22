@@ -180,6 +180,30 @@ img { display: block; max-width: 100% }
 #matches { font-size: 14px; color: var(--muted); min-width: 74px; text-align: right }
 .paper-group { padding-top: 26px }
 .paper-group h3 { font-size: 21px; color: var(--sea) }
+.paper-group summary {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 13px 16px;
+  background: #edf5f5;
+  border-radius: 10px;
+  color: var(--sea);
+  cursor: pointer;
+  list-style: none;
+}
+.paper-group summary::-webkit-details-marker { display: none }
+.paper-group summary:hover { background: #e0efef }
+.paper-group summary::after {
+  content: "";
+  margin-left: auto;
+  margin-right: 4px;
+  flex: 0 0 9px;
+  height: 9px;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg) translate(-2px, -2px);
+}
+.paper-group details[open] summary::after { transform: rotate(225deg) translate(-2px, -2px) }
 .count { font-size: .74em; color: var(--muted); font-weight: 500; margin-left: 4px }
 .paper-list { list-style: none; margin: 13px 0 0; padding: 0 }
 .paper { border-top: 1px solid var(--line); display: grid; grid-template-columns: 56px 1fr; gap: 15px; padding: 17px 0 }
@@ -201,6 +225,9 @@ img { display: block; max-width: 100% }
 .vitae > section + section { margin-top: 32px; border-top: 1px solid var(--line); padding-top: 26px }
 .vitae h2 { margin-bottom: 20px }
 .vitae h3 { margin-bottom: 3px; font-size: 17px }
+#education h3 { display: flex; gap: 9px; align-items: center; min-height: 30px }
+#education h3 img { object-fit: contain; margin-block: -3px }
+#education dt { line-height: 30px }
 .vitae dl { margin: 0; display: grid; grid-template-columns: 162px 1fr; gap: 21px 16px }
 .vitae dt { font-size: 14px }
 .vitae dd { margin: 0; font-size: 15px }
