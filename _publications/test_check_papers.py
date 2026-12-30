@@ -1,7 +1,7 @@
 """Offline regression tests. Never write synthetic data into the site."""
 from copy import deepcopy
 import unittest
-from check_papers import KEYS, validate
+from check_papers import Entries, KEYS, validate
 
 
 def entry(n):
@@ -55,6 +55,32 @@ class CatalogTests(unittest.TestCase):
         self.new[0]["items"].append(dict(promote(entry(5)), doi="10.48550/arXiv.2612.00005"))
         with self.assertRaisesRegex(ValueError, "Invalid journal DOI"):
             validate(self.old, self.new)
+
+
+class PublishedLinkTests(unittest.TestCase):
+    def test_journal_and_preprint_links(self):
+        article = promote(entry(1))
+        markup = """
+            <a class="paper-title" href="https://doi.org/10.9999/example">Example 1 revised</a>
+            <p>2026 A. Example · Example 22</p>
+            <div class="references">
+              <a href="https://doi.org/10.9999/example">DOI 10.9999/example</a>
+              <a href="https://arxiv.org/abs/2612.00001">arXiv preprint</a>
+            </div>"""
+        def check(html):
+            page = Entries()
+            page.feed(html)
+            page.verify([article], "test page")
+
+        check(markup)
+        for wrong in (
+            markup.replace("DOI 10.9999/example", "DOI"),
+            markup.replace("DOI 10.9999/example", "DOI 10.48550/arXiv.2612.00001"),
+            markup.replace('example">DOI', 'wrong">DOI'),
+            markup.replace("abs/2612.00001", "abs/2612.00002"),
+        ):
+            with self.subTest(wrong=wrong), self.assertRaisesRegex(ValueError, "reference labels"):
+                check(wrong)
 
 
 if __name__ == "__main__":

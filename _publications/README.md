@@ -10,6 +10,7 @@ Use **Run workflow** on `master` to rerun. Check **dry_run** to test the candida
 * The [public Google Scholar profile](https://scholar.google.com/citations?user=WcBNVcEAAAAJ) supplies candidate titles if accessible. No login or challenge bypass is attempted. The [NASA ADS API](https://github.com/adsabs/adsabs-dev-api) is optional. A repository Actions secret named `ADS_API_TOKEN` enables its ORCID search. Never put a token in a file. Missing sources are reported. The workflow stops without rewriting the catalog when no Crossref metadata is available.
 * Verify author identity by ORCID, affiliation or full name with corroborating profile, coauthor or known preprint evidence. Check DOI, arXiv ID without version suffix and normalized titles. Report uncertain candidates instead of adding them. A DOI starting with `10.48550/arXiv.` identifies a preprint, not a journal article.
 * Keep earlier work, author annotations and manually curated records. Replace confirmed preprints with the journal article and retain the original arXiv link. New records have a date for sorting. Publications and CV show the entire bibliography. About shows the first three astronomy journal articles.
+* Display the full publication DOI and link both the title and DOI to the published work. Use a separate “arXiv preprint” link for an earlier version. Only standalone preprints display their arXiv ID in place of a DOI. The live check compares each link and its label with the catalog on all three pages.
 
 ## Local tests (optional)
 

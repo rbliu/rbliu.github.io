@@ -16,7 +16,7 @@ permalink: /publications/
   <h2 class="visually-hidden">Bibliography</h2>
   <div class="pub-search" hidden>
     <label for="paper-search">Find a publication</label>
-    <input type="search" id="paper-search" placeholder="Title, year, author or journal" autocomplete="off">
+    <input type="search" id="paper-search" placeholder="Title, year, author, journal, DOI or arXiv ID" autocomplete="off">
     <span role="status" id="matches"></span>
   </div>
   {% include bibliography.html %}
@@ -33,7 +33,8 @@ permalink: /publications/
     for (const group of groups) {
       let count = 0;
       for (const item of group.querySelectorAll('.paper')) {
-        const text = item.textContent.toLowerCase();
+        const refs = Array.from(item.querySelectorAll('.references a'), a => a.href + ' ' + a.title);
+        const text = (item.textContent + ' ' + refs.join(' ')).toLowerCase();
         item.hidden = !words.every(word => text.includes(word));
         if (!item.hidden) count++;
       }

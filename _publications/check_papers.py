@@ -95,15 +95,50 @@ class Entries(HTMLParser):
     def __init__(self):
         super().__init__()
         self.links = []
+        self.references = []
+        self.in_references = False
+        self.reference = None
         self.text = []
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
-        if tag == "a" and "paper-title" in attrs.get("class", "").split():
+        classes = attrs.get("class", "").split()
+        if tag == "a" and "paper-title" in classes:
             self.links.append(attrs.get("href"))
+            self.references.append([])
+        elif tag == "div" and "references" in classes:
+            self.in_references = True
+        elif tag == "a" and self.in_references:
+            self.reference = attrs.get("href"), []
+
+    def handle_endtag(self, tag):
+        if tag == "div":
+            self.in_references = False
+        elif tag == "a" and self.reference is not None:
+            href, label = self.reference
+            self.references[-1].append((href, "".join(label).strip()))
+            self.reference = None
 
     def handle_data(self, data):
         self.text.append(data)
+        if self.reference is not None:
+            self.reference[1].append(data)
+
+    def verify(self, expected, target):
+        ensure(self.links == [link(p) for p in expected], f"Check publication links and order on {target}")
+        text = norm(" ".join(self.text))
+        for p, refs in zip(expected, self.references):
+            for field in ("title", "authors", "venue", "year"):
+                ensure(norm(p[field]) in text, f"Missing {field} on {target} for {p['title']}")
+            wanted = []
+            if p.get("doi"):
+                wanted.append((link(p), "DOI " + p["doi"]))
+            if p.get("arxiv"):
+                label = "arXiv preprint" if p.get("doi") else "arXiv:" + p["arxiv"]
+                wanted.append(("https://arxiv.org/abs/" + p["arxiv"], label))
+            if p.get("url"):
+                wanted.append((p["url"], "NASA GCN"))
+            ensure(refs == wanted, f"Check reference labels and destinations on {target} for {p['title']}")
 
 
 def verify_live(data):
@@ -115,11 +150,7 @@ def verify_live(data):
         req = Request(target + "?verify=" + str(int(time.time())), headers={"User-Agent": "rbliu-site-check/1"})
         with urlopen(req, timeout=30) as response:
             parsed.feed(response.read().decode("utf-8"))
-        ensure(parsed.links == [link(p) for p in expected], f"Check publication links and order on {target}")
-        text = norm(" ".join(parsed.text))
-        for p in expected:
-            for field in ("title", "authors", "venue", "year", "arxiv"):
-                ensure(norm(p.get(field, "")) in text, f"Missing {field} on {target} for {p['title']}")
+        parsed.verify(expected, target)
         print(f"{target} matched {len(expected)} entries")
 
 
