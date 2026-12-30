@@ -1,12 +1,12 @@
-# Binyang Liu · [rbliu.github.io](https://rbliu.github.io/)
+# [rbliu.github.io](https://rbliu.github.io/)
 
-Personal website of Binyang Liu (刘滨阳), Senior Engineer at Purple Mountain Observatory, Chinese Academy of Sciences, Nanjing, China. Built with Jekyll and hosted on GitHub Pages.
+This repository contains the Jekyll source for the website, its publication database and an interactive chart of near-Earth asteroid discoveries. GitHub Pages hosts the site.
 
 [About](https://rbliu.github.io/) · [Research](https://rbliu.github.io/research/) · [Publications](https://rbliu.github.io/publications/) · [CV](https://rbliu.github.io/cv/) · [NEA discoveries](https://rbliu.github.io/nea/)
 
 ## Research and publications
 
-My research spans wide-field survey image processing, gravitational lensing by galaxy clusters, astronomical transients and asteroid surveys. The [research page](https://rbliu.github.io/research/) describes these projects. The Ph.D. entry in my [CV](https://rbliu.github.io/cv/) links to my academic family tree.
+The [research page](https://rbliu.github.io/research/) covers wide-field survey image processing, gravitational lensing by galaxy clusters, astronomical transients and asteroid surveys.
 
 [About](index.html), [Publications](publications.html) and the [CV](cv.html) share a [single bibliography](_data/papers.json). About highlights recent astronomy papers. The longer lists link to journal articles and preprints separately when both are available.
 
