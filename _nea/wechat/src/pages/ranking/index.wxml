@@ -1,0 +1,99 @@
+<view wx:if="{{ready}}" class="screen {{en ? 'en' : 'zh'}}">
+  <view class="hero">
+    <image class="sky" src="/orbits.png" mode="scaleToFill" />
+    <view class="headline">
+      <view class="line">
+        <text class="eyebrow">{{yearly ? t.yearHead : t.allHead}}</text>
+        <button class="language" bindtap="language" hover-class="pressed">{{t.lang}}</button>
+      </view>
+      <view class="big">{{chart.total}}<text class="unit">{{t.unit}}</text></view>
+      <view class="date-line">
+        <text>{{t.through}} {{end}}</text>
+        <text class="added">{{t.added}} +{{chart.added}}</text>
+      </view>
+      <view class="families">
+        <view wx:for="{{chart.families}}" wx:key="label" class="family">
+          <text class="type">{{item.label}}</text><text class="family-count">{{item.count}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+  <view class="sheet">
+    <view class="filters panel">
+      <view class="switch">
+        <button class="segment {{yearly ? '' : 'active'}}" bindtap="changeMode" data-mode="all">{{t.all}}</button>
+        <button class="segment {{yearly ? 'active' : ''}}" bindtap="changeMode" data-mode="year">{{t.year}}</button>
+      </view>
+      <view class="dates">
+        <button class="step" bindtap="previous" aria-label="{{t.previous}}" disabled="{{ym === first}}"><view class="arrow left"></view></button>
+        <picker range="{{years}}" value="{{yearIndex}}" bindchange="pickYear">
+          <view class="choice">{{years[yearIndex]}}<view class="caret"></view></view>
+        </picker>
+        <picker range="{{months}}" value="{{monthIndex}}" bindchange="pickMonth">
+          <view class="choice">{{months[monthIndex]}}<view class="caret"></view></view>
+        </picker>
+        <button class="step" bindtap="next" aria-label="{{t.next}}" disabled="{{ym === latest}}"><view class="arrow"></view></button>
+        <button class="latest" bindtap="latest" aria-label="{{t.latestNote}}" disabled="{{ym === latest}}">{{t.latest}}</button>
+      </view>
+      <view wx:if="{{pending}}" class="notice">{{t.pending}}{{latest}}</view>
+    </view>
+
+    <view class="panel chart">
+      <view class="line bar-title">
+        <text class="title">{{t.rank}}</text>
+        <view class="switch compact">
+          <button class="segment {{linear ? '' : 'active'}}" bindtap="changeScale" data-scale="log">{{t.log}}</button>
+          <button class="segment {{linear ? 'active' : ''}}" bindtap="changeScale" data-scale="linear">{{t.linear}}</button>
+        </view>
+      </view>
+      <view class="row column-names">
+        <text class="ordinal">#</text><text class="fill">{{t.region}}</text>
+        <text class="number">{{t.count}}</text><text class="percent">{{t.share}}</text><view class="icon"></view>
+      </view>
+      <view wx:if="{{!chart.rows.length}}" class="empty">{{t.empty}}</view>
+      <block wx:for="{{['rows', 'extras']}}" wx:for-item="group" wx:key="*this">
+        <view wx:if="{{group === 'extras' && chart.extras.length}}" class="outside">{{t.outside}}</view>
+        <view wx:for="{{chart[group]}}" wx:key="id">
+          <view class="row entry {{expanded === item.id ? 'opened' : ''}}" aria-role="button"
+            hover-class="hover" data-region="{{item.id}}" bindtap="expand">
+            <text class="ordinal">{{item.rank || '–'}}</text>
+            <view class="fill origin">
+              <text class="country {{item.id === '中国' ? 'china' : ''}}">{{item.label}}</text>
+              <view wx:if="{{group === 'rows'}}" class="track">
+                <view class="bar" style="width:{{item.width}}%;background-color:{{item.color}}"></view>
+              </view>
+            </view>
+            <text class="number">{{item.count}}</text><text class="percent">{{item.share}}</text>
+            <view class="icon"><view class="expander"></view></view>
+          </view>
+          <view class="detail" wx:if="{{expanded === item.id}}">
+            <view class="breakdown">
+              <view wx:for="{{detail.types}}" wx:key="label" wx:for-item="type">{{type.label}} <text class="strong">{{type.count}}</text></view>
+            </view>
+            <view class="station-caption">{{t.stations}}</view>
+            <view class="station" wx:for="{{detail.stations}}" wx:for-item="site" wx:key="code">
+              <text class="code">{{site.code}}</text><text class="fill">{{site.label}}</text><text class="site-num">{{site.count}}</text>
+            </view>
+          </view>
+        </view>
+      </block>
+      <view class="hint">{{t.more}} · {{linear ? t.linear : 'log₁₀(1 + n)'}}</view>
+    </view>
+
+    <view class="actions">
+      <button class="action" bindtap="poster" loading="{{busy}}" disabled="{{busy}}">{{t.poster}}</button>
+      <button class="action" bindtap="sendCSV">{{t.csv}}</button>
+      <button class="action primary" open-type="share">{{t.send}}</button>
+    </view>
+    <view class="panel notes">
+      <view class="line note-toggle {{showNotes ? 'opened' : ''}}" bindtap="toggleNotes" aria-role="button">
+        <text>{{t.method}}</text><view class="icon"><view class="expander"></view></view>
+      </view>
+      <view wx:if="{{showNotes}}" class="paragraphs">
+        <view wx:for="{{t.notes}}" wx:key="*this" class="paragraph">{{item}}</view>
+      </view>
+      <view class="credit">Minor Planet Center · {{source}} · {{t.rules}} v{{rules}}</view>
+    </view>
+  </view>
+  <canvas type="2d" id="poster" class="poster"></canvas>
+</view>

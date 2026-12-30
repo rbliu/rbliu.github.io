@@ -1,0 +1,12 @@
+{
+  "pages": ["pages/ranking/index"],
+  "window": {
+    "navigationBarTitleText": "近地小行星发现统计",
+    "navigationBarBackgroundColor": "#102c45",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f0f5f7",
+    "backgroundTextStyle": "dark"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

@@ -1,0 +1,6 @@
+/dist/
+/node_modules/
+*.pem
+*.key
+project.private.config.json
+.env*

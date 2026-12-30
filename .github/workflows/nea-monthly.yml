@@ -18,6 +18,8 @@ jobs:
     if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    outputs:
+      revision: ${{ steps.publish.outputs.revision }}
     steps:
       - uses: actions/checkout@v4
       - name: Test the published catalog and attribution rules
@@ -27,6 +29,7 @@ jobs:
           python3 _nea/update.py --db "$RUNNER_TEMP/nea.sqlite"
           python3 -m unittest discover -s _nea
       - name: Save the public totals
+        id: publish
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -35,6 +38,7 @@ jobs:
             git commit -m "Refresh NEA discovery counts through $(jq -r .cutoff nea/data.json)"
             git push origin HEAD:master
           fi
+          echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - name: Request a GitHub Pages build for the branch source
         env:
           GH_TOKEN: ${{ github.token }}
@@ -42,3 +46,14 @@ jobs:
       - name: Record the release and any unassigned projects
         run: |
           jq -r '"Through \(.cutoff) — \(.total) NEAs, rules v\(.rules)\n", (.pending[] | "- \(.[0]) (\(.[2]))")' nea/data.json >> "$GITHUB_STEP_SUMMARY"
+
+  wechat:
+    needs: refresh
+    permissions:
+      contents: read
+    uses: ./.github/workflows/nea-wechat.yml
+    with:
+      revision: ${{ needs.refresh.outputs.revision }}
+      upload: ${{ vars.NEA_WECHAT_UPLOAD == 'true' }}
+    secrets:
+      WECHAT_UPLOAD_KEY: ${{ secrets.WECHAT_UPLOAD_KEY }}

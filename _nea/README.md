@@ -1,5 +1,7 @@
 # 近地小行星月度统计
 
+[微信小程序](wechat/README.md)随月度数据打包，内置与网页相同的月度快照。上传开发版需单独启用，审核和公开发布由管理员操作。
+
 [查看交互图表](https://rbliu.github.io/nea/) · [查看工作流](https://github.com/rbliu/rbliu.github.io/actions/workflows/nea-monthly.yml)
 
 ## 数据与范围

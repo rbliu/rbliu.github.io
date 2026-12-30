@@ -1,0 +1,114 @@
+page {
+  background: #f0f5f7;
+  color: #163349;
+  font-size: 28rpx;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+button, button[class] {
+  margin: 0;
+  width: auto;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  color: inherit;
+  font: inherit;
+  line-height: 1.4;
+}
+button::after { border: none }
+button[disabled] { color: #a0b0ba !important; background-color: transparent !important }
+button.button-hover, .pressed, .hover { opacity: .67 }
+.screen { max-width: 620px; margin: 0 auto }
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(126deg,#102c45 31%,#12425c 74%,#155765);
+  color: #fff;
+}
+.sky { position: absolute; top: 18rpx; right: -46rpx; width: 486rpx; height: 264rpx; opacity: .95 }
+.headline { position: relative; padding: 20rpx 40rpx 62rpx; background: linear-gradient(90deg,#102c45 5%,rgba(16,44,69,.76) 35%,rgba(16,44,69,0) 65%) }
+.line, .families, .row, .dates, .switch, .actions, .breakdown, .station, .origin, .choice, .date-line {
+  display: flex; align-items: center;
+}
+.line, .dates, .actions, .breakdown { justify-content: space-between }
+.eyebrow { font-size: 28rpx; color: #cee8ee; letter-spacing: 2rpx }
+.en .eyebrow { letter-spacing: 0 }
+button.language {
+  width: 80rpx;
+  line-height: 50rpx;
+  background-color: rgba(11,44,65,.48);
+  font-size: 23rpx;
+  color: #e8f9fb;
+  border: 1rpx solid rgba(204,241,247,.34);
+  border-radius: 30rpx;
+}
+.big { font-size: 88rpx; line-height: 1.17; font-weight: 650; letter-spacing: -2rpx }
+.unit { font-size: 27rpx; margin-left: 15rpx; color: #c5dfe9; letter-spacing: 0; font-weight: 400 }
+.date-line { margin: 14rpx 0 30rpx; color: #e1edf1; font-size: 24rpx }
+.added { margin-left: 19rpx; padding-left: 19rpx; border-left: 1rpx solid #5a7d91; color: #93f1df; font-weight: 500 }
+.families { border-top: 1rpx solid rgba(195,228,240,.22); padding-top: 24rpx }
+.family { flex: 1; text-align: center; line-height: 1.25 }
+.family + .family { border-left: 1rpx solid rgba(195,228,240,.22) }
+.type { color: #b5d0de; font-size: 23rpx; margin-right: 10rpx }
+.family-count { font-size: 28rpx; font-weight: 600 }
+.sheet { position: relative; margin: -32rpx 24rpx 0; padding-bottom: 46rpx; padding-bottom: calc(46rpx + env(safe-area-inset-bottom)) }
+.panel, button.action {
+  background: #fff;
+  border-radius: 26rpx;
+  box-shadow: 0 6rpx 20rpx rgba(15,47,70,.055);
+}
+.filters { padding: 20rpx 24rpx 8rpx }
+.switch { padding: 7rpx; background: #edf3f5; border-radius: 20rpx }
+button.segment { flex: 1; font-size: 27rpx; line-height: 66rpx; color: #566e7b; border-radius: 14rpx }
+button.segment.active { color: #096c71; background: white; font-weight: 600; box-shadow: 0 2rpx 9rpx rgba(16,53,71,.1) }
+.dates { margin-top: 8rpx }
+button.step, .choice, .icon { display: flex; align-items: center; justify-content: center }
+button.step { width: 66rpx; height: 84rpx; color: #236276 }
+.arrow, .caret, .expander { width: 15rpx; height: 15rpx; border-top: 3rpx solid currentColor; border-right: 3rpx solid currentColor; transform: rotate(45deg) }
+.arrow.left { transform: rotate(-135deg) }
+.choice { font-size: 31rpx; font-weight: 600; padding: 0 10rpx; min-width: 100rpx; height: 84rpx }
+.caret { width: 10rpx; height: 10rpx; border-width: 2rpx; transform: rotate(135deg); color: #65808f; margin: -5rpx 0 0 16rpx }
+button.latest { color: #077972; font-size: 25rpx; font-weight: 600; line-height: 66rpx; padding: 0 12rpx }
+.notice { margin: 4rpx 0 12rpx; font-size: 24rpx; background: #fff6e6; color: #8a530a; padding: 14rpx; border-radius: 10rpx }
+.chart { margin-top: 20rpx; padding: 24rpx 26rpx 0 }
+.title { font-size: 33rpx; font-weight: 650 }
+.compact { width: 230rpx; padding: 5rpx; border-radius: 15rpx }
+.compact .segment { line-height: 53rpx; border-radius: 11rpx; font-size: 24rpx }
+.row { text-align: right }
+.column-names { color: #657c89; font-size: 22rpx; padding: 26rpx 0 12rpx }
+.ordinal { width: 45rpx; text-align: left }
+.fill { flex: 1; min-width: 0; text-align: left }
+.number { width: 110rpx }
+.percent { width: 108rpx }
+.icon { width: 32rpx; height: 35rpx; justify-content: flex-end }
+.expander { width: 11rpx; height: 11rpx; border-width: 2rpx; color: #859caa; transform: rotate(135deg); margin: -6rpx 4rpx 0 0 }
+.opened .expander { transform: rotate(-45deg); margin-top: 7rpx; color: #057b74 }
+.entry { min-height: 85rpx; border-top: 1rpx solid #ebf0f3 }
+.entry .ordinal { color: #69808f; font-size: 24rpx }
+.entry .number { font-size: 29rpx; font-weight: 600 }
+.entry .percent { font-size: 24rpx; color: #4f697a }
+.country { width: 135rpx; font-size: 27rpx; line-height: 1.25; overflow-wrap: anywhere; font-weight: 500 }
+.china { color: #00796f; font-weight: 650 }
+.track { height: 22rpx; flex: 1; margin-left: 8rpx; border-radius: 0 6rpx 6rpx 0; overflow: hidden; background: #edf3f6 }
+.bar { height: 100%; min-width: 1px; border-radius: 0 6rpx 6rpx 0 }
+.en .origin { display: block; padding: 14rpx 0 }
+.en .track { margin: 9rpx 0 0; height: 12rpx }
+.en .country { font-size: 25rpx; width: auto }
+.detail { background: #f2f8f8; border-radius: 16rpx; padding: 22rpx; margin-bottom: 14rpx; font-size: 23rpx; color: #3c5e6e }
+.breakdown { padding-bottom: 16rpx; border-bottom: 1rpx solid #dce9ea }
+.strong, .code, .site-num { font-weight: 600; color: #163d53 }
+.station-caption { margin: 16rpx 0 10rpx; color: #597381 }
+.station { padding: 8rpx 0; align-items: flex-start; line-height: 1.48; overflow-wrap: anywhere }
+.code { width: 71rpx; font-family: monospace; color: #00746e }
+.site-num { margin-left: 15rpx }
+.outside { padding: 23rpx 0; font-size: 23rpx; color: #607786; border-top: 2rpx solid #dfe9eb }
+.hint, .empty { padding: 22rpx 0 26rpx; border-top: 1rpx solid #ebf0f3; color: #617889; font-size: 22rpx; text-align: center }
+.actions { margin: 22rpx 0 }
+button.action { width: 31.6%; font-size: 26rpx; color: #096d71; line-height: 86rpx; border-radius: 19rpx }
+button.primary { background-color: #086d74; color: white }
+.notes { padding: 22rpx 26rpx; line-height: 1.55 }
+.note-toggle { color: #26465c; font-size: 27rpx; font-weight: 600; min-height: 56rpx }
+.paragraph { margin: 18rpx 0; color: #3d5b6f; font-size: 25rpx }
+.credit { font-size: 22rpx; color: #617889; margin-top: 4rpx }
+.poster { position: fixed; top: 0; left: -1500px; width: 1px; height: 1px; pointer-events: none }

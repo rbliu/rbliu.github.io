@@ -1,0 +1,79 @@
+name: NEA WeChat Mini Program
+on:
+  workflow_call:
+    inputs:
+      revision:
+        type: string
+        required: true
+      upload:
+        type: boolean
+        default: false
+    secrets:
+      WECHAT_UPLOAD_KEY:
+        required: false
+  workflow_dispatch:
+    inputs:
+      upload:
+        type: boolean
+        description: Upload a WeChat development version for manual review
+        default: false
+  push:
+    branches: [master]
+    paths:
+      - '_nea/wechat/**'
+      - '.github/workflows/nea-wechat.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nea-wechat-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          ref: ${{ inputs.revision || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - name: Check the website data and attribution rules
+        run: python3 -m unittest discover -s _nea
+      - name: Install pinned compiler tools
+        working-directory: _nea/wechat
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Build and check the offline Mini Program
+        id: package
+        working-directory: _nea/wechat
+        run: |
+          npm test
+          node compile.js
+          month=$(jq -r '.cutoff[0:7]' ../../nea/data.json)
+          echo "month=$month" >> "$GITHUB_OUTPUT"
+          echo "Built NEA through $month from $(git rev-parse --short HEAD)." >> "$GITHUB_STEP_SUMMARY"
+      - name: Save the importable project, without credentials
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: NEA-WeChat-${{ steps.package.outputs.month }}
+          path: _nea/wechat/dist/
+          if-no-files-found: error
+          retention-days: 60
+      - name: Upload the development version to WeChat
+        if: inputs.upload == true && github.event_name != 'push'
+        working-directory: _nea/wechat
+        env:
+          WECHAT_APPID: ${{ vars.WECHAT_APPID }}
+          WECHAT_UPLOAD_KEY: ${{ secrets.WECHAT_UPLOAD_KEY }}
+        run: |
+          node upload.js
+          echo "WeChat development version uploaded. Submit for review and release from WeChat." >> "$GITHUB_STEP_SUMMARY"
+      - name: Confirm build-only mode
+        if: inputs.upload != true || github.event_name == 'push'
+        run: echo "Download the project in Artifacts. No WeChat upload was requested." >> "$GITHUB_STEP_SUMMARY"
